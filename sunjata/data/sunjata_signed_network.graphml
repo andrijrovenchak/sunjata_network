@@ -1,0 +1,561 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d0" for="edge" attr.name="sign" attr.type="long"/>
+<graph edgedefault="undirected"><node id="Balla Fasséké"/>
+<node id="Farakourou"/>
+<node id="Gnankouman Doua"/>
+<node id="Kamandjan"/>
+<node id="Nana Triban"/>
+<node id="Naré Maghan"/>
+<node id="Sogolon"/>
+<node id="Soumaoro"/>
+<node id="Soundjata"/>
+<node id="Bamari Tagnogokelin"/>
+<node id="Kabala Sïmbon"/>
+<node id="Kani Sïmbon"/>
+<node id="Kanignogo Sïmbon"/>
+<node id="M'Bali Néné"/>
+<node id="Mamadi Kani"/>
+<node id="Bello"/>
+<node id="Bello Balzan"/>
+<node id="Bilali Bounama"/>
+<node id="Dieu"/>
+<node id="Mahomet"/>
+<node id="Bintou Kouyaté"/>
+<node id="Djeli Kedian Kouyaté"/>
+<node id="Djeli Mamadou Kouyaté"/>
+<node id="Dalikïmbon"/>
+<node id="Sinikïmbon"/>
+<node id="Damai Kalabi"/>
+<node id="Lahilatoul Kalabi"/>
+<node id="Latal Kalabi"/>
+<node id="Dankaran Touman"/>
+<node id="Fakoli"/>
+<node id="Sassouma Bérété"/>
+<node id="Kankou Moussa"/>
+<node id="Djamarou"/>
+<node id="Kolonkan"/>
+<node id="Manding Bory"/>
+<node id="Djolofin Mansa"/>
+<node id="Fran Kamara"/>
+<node id="Keleya"/>
+<node id="Sosso-Balla"/>
+<node id="Nounfaïri"/>
+<node id="Kalabi Bomba"/>
+<node id="Kalabi Daman"/>
+<node id="Kassia"/>
+<node id="Kita Mansa"/>
+<node id="Kondolon"/>
+<node id="Sané"/>
+<node id="Kountoun Manian"/>
+<node id="Lawalo"/>
+<node id="Mamadou Lamine"/>
+<node id="Sia"/>
+<node id="Namandjé"/>
+<node id="Mandjan Bérété"/>
+<node id="Singbin Mara Cissé"/>
+<node id="Mansa Konkon"/>
+<node id="Mansa Kourou"/>
+<node id="Massiran"/>
+<node id="Moussa Tounkara"/>
+<node id="Soumaba Cissé"/>
+<node id="Niagalin M'Bali Faly"/>
+<node id="Sounoumba Traoré"/>
+<node id="Noumounkeba"/>
+<node id="Oulamba"/>
+<node id="Oulani"/>
+<node id="Siara Kouman Konaté"/>
+<node id="Soumosso Konkomba"/>
+<edge source="Balla Fasséké" target="Farakourou">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Gnankouman Doua">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Kamandjan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Nana Triban">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Naré Maghan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Sogolon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Soumaoro">
+  <data key="d0">-1</data>
+  <data key="d1">7.0</data>
+</edge>
+<edge source="Balla Fasséké" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">23.0</data>
+</edge>
+<edge source="Farakourou" target="Nounfaïri">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Farakourou" target="Sogolon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Farakourou" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Gnankouman Doua" target="Naré Maghan">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Gnankouman Doua" target="Sogolon">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Gnankouman Doua" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Kamandjan" target="Dalikïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kamandjan" target="Fakoli">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kamandjan" target="Fran Kamara">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Kamandjan" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kamandjan" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">7.0</data>
+</edge>
+<edge source="Nana Triban" target="Dankaran Touman">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Nana Triban" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Nana Triban" target="Naré Maghan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Nana Triban" target="Sassouma Bérété">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Nana Triban" target="Soumaoro">
+  <data key="d0">-1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Nana Triban" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Naré Maghan" target="Bello Balzan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Dankaran Touman">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Djamarou">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Kolonkan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Kountoun Manian">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Naré Maghan" target="Namandjé">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Naré Maghan" target="Nounfaïri">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Sassouma Bérété">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Naré Maghan" target="Sogolon">
+  <data key="d0">1</data>
+  <data key="d1">7.0</data>
+</edge>
+<edge source="Naré Maghan" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">8.0</data>
+</edge>
+<edge source="Sogolon" target="Dieu">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Djamarou">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Sogolon" target="Kolonkan">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Sogolon" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Sogolon" target="Mandjan Bérété">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Mansa Konkon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Massiran">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Sogolon" target="Moussa Tounkara">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Sogolon" target="Namandjé">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Oulamba">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Oulani">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Sassouma Bérété">
+  <data key="d0">-1</data>
+  <data key="d1">9.0</data>
+</edge>
+<edge source="Sogolon" target="Soumaba Cissé">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sogolon" target="Soundjata">
+  <data key="d0">1</data>
+  <data key="d1">17.0</data>
+</edge>
+<edge source="Soumaoro" target="Dankaran Touman">
+  <data key="d0">-1</data>
+  <data key="d1">5.0</data>
+</edge>
+<edge source="Soumaoro" target="Fakoli">
+  <data key="d0">-1</data>
+  <data key="d1">13.0</data>
+</edge>
+<edge source="Soumaoro" target="Fran Kamara">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soumaoro" target="Kassia">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Soumaoro" target="Keleya">
+  <data key="d0">-1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Soumaoro" target="Sosso-Balla">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Soumaoro" target="Soundjata">
+  <data key="d0">-1</data>
+  <data key="d1">51.0</data>
+</edge>
+<edge source="Soundjata" target="Dankaran Touman">
+  <data key="d0">-1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Soundjata" target="Dieu">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Soundjata" target="Djamarou">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Djolofin Mansa">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Fakoli">
+  <data key="d0">1</data>
+  <data key="d1">26.0</data>
+</edge>
+<edge source="Soundjata" target="Fran Kamara">
+  <data key="d0">1</data>
+  <data key="d1">15.0</data>
+</edge>
+<edge source="Soundjata" target="Kita Mansa">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Kolonkan">
+  <data key="d0">1</data>
+  <data key="d1">4.0</data>
+</edge>
+<edge source="Soundjata" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">19.0</data>
+</edge>
+<edge source="Soundjata" target="Mandjan Bérété">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Mansa Konkon">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Mansa Kourou">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Moussa Tounkara">
+  <data key="d0">1</data>
+  <data key="d1">4.0</data>
+</edge>
+<edge source="Soundjata" target="Noumounkeba">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Sassouma Bérété">
+  <data key="d0">-1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Soundjata" target="Siara Kouman Konaté">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Singbin Mara Cissé">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Soundjata" target="Sosso-Balla">
+  <data key="d0">-1</data>
+  <data key="d1">8.0</data>
+</edge>
+<edge source="Soundjata" target="Soumosso Konkomba">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bamari Tagnogokelin" target="Kabala Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bamari Tagnogokelin" target="Kani Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bamari Tagnogokelin" target="Kanignogo Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bamari Tagnogokelin" target="M'Bali Néné">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bamari Tagnogokelin" target="Mamadi Kani">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kabala Sïmbon" target="Kani Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kabala Sïmbon" target="Kanignogo Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kabala Sïmbon" target="Mamadi Kani">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kani Sïmbon" target="Kanignogo Sïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kani Sïmbon" target="Mamadi Kani">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kanignogo Sïmbon" target="Mamadi Kani">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="M'Bali Néné" target="Bello">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Mamadi Kani" target="Kalabi Bomba">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bello" target="Bello Balzan">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bilali Bounama" target="Dieu">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bilali Bounama" target="Mahomet">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Dieu" target="Kankou Moussa">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Dieu" target="Lahilatoul Kalabi">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Dieu" target="Mahomet">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bintou Kouyaté" target="Djeli Kedian Kouyaté">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Bintou Kouyaté" target="Djeli Mamadou Kouyaté">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Djeli Kedian Kouyaté" target="Djeli Mamadou Kouyaté">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Dalikïmbon" target="Sinikïmbon">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Damai Kalabi" target="Lahilatoul Kalabi">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Damai Kalabi" target="Latal Kalabi">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Lahilatoul Kalabi" target="Kalabi Bomba">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Lahilatoul Kalabi" target="Kalabi Daman">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Latal Kalabi" target="Lawalo">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Dankaran Touman" target="Fakoli">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Dankaran Touman" target="Sassouma Bérété">
+  <data key="d0">1</data>
+  <data key="d1">6.0</data>
+</edge>
+<edge source="Fakoli" target="Fran Kamara">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Fakoli" target="Keleya">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Fakoli" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Fakoli" target="Sosso-Balla">
+  <data key="d0">-1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Sassouma Bérété" target="Mandjan Bérété">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Djamarou" target="Kolonkan">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Djamarou" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kolonkan" target="Manding Bory">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Manding Bory" target="Fran Kamara">
+  <data key="d0">1</data>
+  <data key="d1">2.0</data>
+</edge>
+<edge source="Manding Bory" target="Namandjé">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+<edge source="Kalabi Bomba" target="Kalabi Daman">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Kondolon" target="Sané">
+  <data key="d0">1</data>
+  <data key="d1">5.0</data>
+</edge>
+<edge source="Mamadou Lamine" target="Sia">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Mandjan Bérété" target="Singbin Mara Cissé">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Moussa Tounkara" target="Soumaba Cissé">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Niagalin M'Bali Faly" target="Sounoumba Traoré">
+  <data key="d0">1</data>
+  <data key="d1">1.0</data>
+</edge>
+<edge source="Oulamba" target="Oulani">
+  <data key="d0">1</data>
+  <data key="d1">3.0</data>
+</edge>
+</graph></graphml>

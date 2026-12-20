@@ -1,0 +1,124 @@
+source,target,sign,n_friendly,n_hostile,n_neutral_blocks
+Fakoli,Soundjata,friendly,26,0,0
+Balla Fasséké,Soundjata,friendly,23,0,0
+Manding Bory,Soundjata,friendly,19,0,1
+Sogolon,Soundjata,friendly,17,0,0
+Fran Kamara,Soundjata,friendly,15,0,0
+Naré Maghan,Soundjata,friendly,8,0,0
+Kamandjan,Soundjata,friendly,7,0,0
+Naré Maghan,Sogolon,friendly,7,0,0
+Dankaran Touman,Sassouma Bérété,friendly,6,0,0
+Kondolon,Sané,friendly,5,0,0
+Kolonkan,Soundjata,friendly,4,0,0
+Moussa Tounkara,Soundjata,friendly,4,0,0
+Balla Fasséké,Gnankouman Doua,friendly,3,0,0
+Balla Fasséké,Nana Triban,friendly,3,0,0
+Bilali Bounama,Mahomet,friendly,3,0,0
+Fakoli,Fran Kamara,friendly,3,0,0
+Fran Kamara,Kamandjan,friendly,3,0,0
+Gnankouman Doua,Naré Maghan,friendly,3,0,0
+Manding Bory,Namandjé,friendly,3,0,0
+Manding Bory,Sogolon,friendly,3,0,1
+Nana Triban,Soundjata,friendly,3,0,1
+Oulamba,Oulani,friendly,3,0,0
+Balla Fasséké,Farakourou,friendly,2,0,0
+Dieu,Lahilatoul Kalabi,friendly,2,0,0
+Dieu,Soundjata,friendly,2,0,3
+Djamarou,Kolonkan,friendly,2,0,0
+Djamarou,Sogolon,friendly,2,0,0
+Fakoli,Keleya,friendly,3,0,0
+Fran Kamara,Manding Bory,friendly,2,0,0
+Gnankouman Doua,Sogolon,friendly,2,0,0
+Gnankouman Doua,Soundjata,friendly,2,0,0
+Kassia,Soumaoro,friendly,2,0,0
+Kolonkan,Sogolon,friendly,2,0,0
+Manding Bory,Naré Maghan,friendly,2,0,0
+Mandjan Bérété,Sassouma Bérété,friendly,2,0,0
+Massiran,Sogolon,friendly,2,0,0
+Moussa Tounkara,Sogolon,friendly,2,0,0
+Namandjé,Naré Maghan,friendly,2,0,0
+Nana Triban,Sassouma Bérété,friendly,2,0,0
+Sosso-Balla,Soumaoro,friendly,2,0,0
+Balla Fasséké,Kamandjan,friendly,1,0,0
+Balla Fasséké,Naré Maghan,friendly,1,0,0
+Balla Fasséké,Sogolon,friendly,1,0,0
+Bamari Tagnogokelin,Kabala Sïmbon,friendly,1,0,0
+Bamari Tagnogokelin,Kani Sïmbon,friendly,1,0,0
+Bamari Tagnogokelin,Kanignogo Sïmbon,friendly,1,0,0
+Bamari Tagnogokelin,M'Bali Néné,friendly,1,0,0
+Bamari Tagnogokelin,Mamadi Kani,friendly,1,0,0
+Bello,Bello Balzan,friendly,1,0,0
+Bello,M'Bali Néné,friendly,1,0,0
+Bello Balzan,Naré Maghan,friendly,1,0,0
+Bilali Bounama,Dieu,friendly,1,0,0
+Bintou Kouyaté,Djeli Kedian Kouyaté,friendly,1,0,0
+Bintou Kouyaté,Djeli Mamadou Kouyaté,friendly,1,0,0
+Dalikïmbon,Kamandjan,friendly,1,0,0
+Dalikïmbon,Sinikïmbon,friendly,1,0,0
+Damai Kalabi,Lahilatoul Kalabi,friendly,1,0,0
+Damai Kalabi,Latal Kalabi,friendly,1,0,0
+Dankaran Touman,Fakoli,friendly,1,0,0
+Dankaran Touman,Nana Triban,friendly,1,0,0
+Dankaran Touman,Naré Maghan,friendly,1,0,2
+Dieu,Kankou Moussa,friendly,1,0,0
+Dieu,Mahomet,friendly,1,0,0
+Dieu,Sogolon,friendly,1,0,1
+Djamarou,Manding Bory,friendly,1,0,1
+Djamarou,Naré Maghan,friendly,1,0,0
+Djamarou,Soundjata,friendly,1,0,0
+Djeli Kedian Kouyaté,Djeli Mamadou Kouyaté,friendly,1,0,0
+Fakoli,Kamandjan,friendly,1,0,0
+Fakoli,Manding Bory,friendly,1,0,0
+Farakourou,Nounfaïri,friendly,1,0,0
+Farakourou,Sogolon,friendly,1,0,0
+Farakourou,Soundjata,friendly,1,0,0
+Kabala Sïmbon,Kani Sïmbon,friendly,1,0,0
+Kabala Sïmbon,Kanignogo Sïmbon,friendly,1,0,0
+Kabala Sïmbon,Mamadi Kani,friendly,1,0,0
+Kalabi Bomba,Kalabi Daman,friendly,1,0,0
+Kalabi Bomba,Lahilatoul Kalabi,friendly,1,0,0
+Kalabi Bomba,Mamadi Kani,friendly,1,0,0
+Kalabi Daman,Lahilatoul Kalabi,friendly,1,0,0
+Kamandjan,Manding Bory,friendly,1,0,0
+Kani Sïmbon,Kanignogo Sïmbon,friendly,1,0,0
+Kani Sïmbon,Mamadi Kani,friendly,1,0,0
+Kanignogo Sïmbon,Mamadi Kani,friendly,1,0,0
+Kolonkan,Manding Bory,friendly,1,0,1
+Kolonkan,Naré Maghan,friendly,1,0,0
+Kountoun Manian,Naré Maghan,friendly,1,0,0
+Latal Kalabi,Lawalo,friendly,1,0,0
+Mamadou Lamine,Sia,friendly,1,0,0
+Manding Bory,Nana Triban,friendly,1,0,1
+Mandjan Bérété,Singbin Mara Cissé,friendly,1,0,1
+Mandjan Bérété,Sogolon,friendly,1,0,0
+Mandjan Bérété,Soundjata,friendly,1,0,0
+Mansa Konkon,Sogolon,friendly,1,0,0
+Mansa Kourou,Soundjata,friendly,1,0,0
+Moussa Tounkara,Soumaba Cissé,friendly,1,0,0
+Namandjé,Sogolon,friendly,1,0,1
+Nana Triban,Naré Maghan,friendly,1,0,0
+Naré Maghan,Nounfaïri,friendly,1,0,0
+Naré Maghan,Sassouma Bérété,friendly,1,0,3
+Niagalin M'Bali Faly,Sounoumba Traoré,friendly,1,0,0
+Oulamba,Sogolon,friendly,1,0,0
+Oulani,Sogolon,friendly,1,0,0
+Siara Kouman Konaté,Soundjata,friendly,1,0,0
+Singbin Mara Cissé,Soundjata,friendly,1,0,0
+Sogolon,Soumaba Cissé,friendly,1,0,0
+Soumosso Konkomba,Soundjata,friendly,1,0,0
+Soumaoro,Soundjata,hostile,0,51,9
+Fakoli,Soumaoro,hostile,0,13,3
+Sassouma Bérété,Sogolon,hostile,0,9,2
+Sosso-Balla,Soundjata,hostile,0,8,1
+Balla Fasséké,Soumaoro,hostile,0,7,1
+Dankaran Touman,Soumaoro,hostile,0,5,0
+Dankaran Touman,Soundjata,hostile,0,2,2
+Keleya,Soumaoro,hostile,0,3,1
+Nana Triban,Soumaoro,hostile,0,3,0
+Sassouma Bérété,Soundjata,hostile,0,3,4
+Djolofin Mansa,Soundjata,hostile,0,1,0
+Fakoli,Sosso-Balla,hostile,0,1,0
+Fran Kamara,Soumaoro,hostile,0,1,1
+Kita Mansa,Soundjata,hostile,0,1,0
+Mansa Konkon,Soundjata,hostile,0,1,1
+Noumounkeba,Soundjata,hostile,0,1,0

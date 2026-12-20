@@ -1,0 +1,515 @@
+block,first_sheet_row,last_sheet_row,source,target,label (F friendly / H hostile / N neutral co-mention)
+3,29,29,Bintou Kouyaté,Djeli Kedian Kouyaté,F
+3,29,29,Bintou Kouyaté,Djeli Mamadou Kouyaté,F
+3,29,29,Djeli Kedian Kouyaté,Djeli Mamadou Kouyaté,F
+22,48,48,Alexandre le Grand,Soundjata,N
+24,50,50,Sogolon,Soundjata,F
+31,57,57,Naré Maghan,Soundjata,F
+36,62,62,Bilali Bounama,Dieu,F
+36,62,62,Bilali Bounama,Mahomet,F
+36,62,62,Dieu,Mahomet,F
+39,65,66,Damai Kalabi,Lahilatoul Kalabi,F
+39,65,66,Damai Kalabi,Latal Kalabi,F
+39,65,66,Damai Kalabi,Lawalo,N
+39,65,66,Lahilatoul Kalabi,Latal Kalabi,N
+39,65,66,Lahilatoul Kalabi,Lawalo,N
+39,65,66,Latal Kalabi,Lawalo,F
+41,68,68,Dieu,Lahilatoul Kalabi,F
+43,70,70,Dieu,Lahilatoul Kalabi,F
+44,71,71,Kalabi Bomba,Kalabi Daman,F
+44,71,71,Kalabi Bomba,Lahilatoul Kalabi,F
+44,71,71,Kalabi Daman,Lahilatoul Kalabi,F
+47,74,74,Kalabi Bomba,Mamadi Kani,F
+51,78,78,Kondolon,Sané,F
+56,83,83,Bamari Tagnogokelin,Kabala Sïmbon,F
+56,83,83,Bamari Tagnogokelin,Kani Sïmbon,F
+56,83,83,Bamari Tagnogokelin,Kanignogo Sïmbon,F
+56,83,83,Bamari Tagnogokelin,Mamadi Kani,F
+56,83,83,Kabala Sïmbon,Kani Sïmbon,F
+56,83,83,Kabala Sïmbon,Kanignogo Sïmbon,F
+56,83,83,Kabala Sïmbon,Mamadi Kani,F
+56,83,83,Kani Sïmbon,Kanignogo Sïmbon,F
+56,83,83,Kani Sïmbon,Mamadi Kani,F
+56,83,83,Kanignogo Sïmbon,Mamadi Kani,F
+58,85,85,Bamari Tagnogokelin,Bello,N
+58,85,85,Bamari Tagnogokelin,Bello Balzan,N
+58,85,85,Bamari Tagnogokelin,M'Bali Néné,F
+58,85,85,Bamari Tagnogokelin,Naré Maghan,N
+58,85,85,Bello,Bello Balzan,F
+58,85,85,Bello,M'Bali Néné,F
+58,85,85,Bello,Naré Maghan,N
+58,85,85,Bello Balzan,M'Bali Néné,N
+58,85,85,Bello Balzan,Naré Maghan,F
+58,85,85,M'Bali Néné,Naré Maghan,N
+59,86,86,Naré Maghan,Soundjata,F
+60,87,87,Dankaran Touman,Djamarou,N
+60,87,87,Dankaran Touman,Kolonkan,N
+60,87,87,Dankaran Touman,Manding Bory,N
+60,87,87,Dankaran Touman,Namandjé,N
+60,87,87,Dankaran Touman,Nana Triban,F
+60,87,87,Dankaran Touman,Naré Maghan,F
+60,87,87,Dankaran Touman,Sassouma Bérété,F
+60,87,87,Dankaran Touman,Sogolon,N
+60,87,87,Dankaran Touman,Soundjata,N
+60,87,87,Djamarou,Kolonkan,F
+60,87,87,Djamarou,Manding Bory,N
+60,87,87,Djamarou,Namandjé,N
+60,87,87,Djamarou,Nana Triban,N
+60,87,87,Djamarou,Naré Maghan,F
+60,87,87,Djamarou,Sassouma Bérété,N
+60,87,87,Djamarou,Sogolon,F
+60,87,87,Djamarou,Soundjata,F
+60,87,87,Kolonkan,Manding Bory,N
+60,87,87,Kolonkan,Namandjé,N
+60,87,87,Kolonkan,Nana Triban,N
+60,87,87,Kolonkan,Naré Maghan,F
+60,87,87,Kolonkan,Sassouma Bérété,N
+60,87,87,Kolonkan,Sogolon,F
+60,87,87,Kolonkan,Soundjata,F
+60,87,87,Manding Bory,Namandjé,F
+60,87,87,Manding Bory,Nana Triban,N
+60,87,87,Manding Bory,Naré Maghan,F
+60,87,87,Manding Bory,Sassouma Bérété,N
+60,87,87,Manding Bory,Sogolon,N
+60,87,87,Manding Bory,Soundjata,N
+60,87,87,Namandjé,Nana Triban,N
+60,87,87,Namandjé,Naré Maghan,F
+60,87,87,Namandjé,Sassouma Bérété,N
+60,87,87,Namandjé,Sogolon,N
+60,87,87,Namandjé,Soundjata,N
+60,87,87,Nana Triban,Naré Maghan,F
+60,87,87,Nana Triban,Sassouma Bérété,F
+60,87,87,Nana Triban,Sogolon,N
+60,87,87,Nana Triban,Soundjata,N
+60,87,87,Naré Maghan,Sassouma Bérété,F
+60,87,87,Naré Maghan,Sogolon,F
+60,87,87,Naré Maghan,Soundjata,F
+60,87,87,Sassouma Bérété,Sogolon,N
+60,87,87,Sassouma Bérété,Soundjata,N
+60,87,87,Sogolon,Soundjata,F
+67,94,94,Bilali Bounama,Mahomet,F
+68,95,95,Kankou Moussa,Mahomet,N
+83,112,112,Kondolon,Sané,F
+90,119,119,Naré Maghan,Soundjata,F
+94,123,123,Kondolon,Sané,F
+104,133,133,Kondolon,Sané,F
+147,178,178,Gnankouman Doua,Naré Maghan,F
+160,191,191,Oulamba,Oulani,F
+247,282,282,Gnankouman Doua,Sogolon,F
+288,325,325,Oulamba,Oulani,F
+288,325,325,Oulamba,Sogolon,F
+288,325,325,Oulani,Sogolon,F
+289,326,326,Naré Maghan,Sogolon,F
+346,387,387,Oulamba,Oulani,F
+358,400,400,Sassouma Bérété,Sogolon,H
+374,417,417,Naré Maghan,Sogolon,F
+436,482,482,Sassouma Bérété,Sogolon,H
+448,494,494,Gnankouman Doua,Naré Maghan,F
+459,505,505,Naré Maghan,Sogolon,F
+460,506,507,Dieu,Gnankouman Doua,N
+461,508,508,Naré Maghan,Nounfaïri,F
+470,518,518,Gnankouman Doua,Soundjata,F
+471,519,519,Sassouma Bérété,Sogolon,H
+473,521,521,Sogolon,Soundjata,F
+476,524,524,Dankaran Touman,Sassouma Bérété,F
+477,525,525,Naré Maghan,Soundjata,F
+478,526,526,Balla Fasséké,Gnankouman Doua,F
+485,533,533,Balla Fasséké,Dieu,N
+485,533,533,Balla Fasséké,Soundjata,F
+485,533,533,Dieu,Soundjata,N
+490,539,540,Sogolon,Soundjata,F
+496,546,546,Gnankouman Doua,Naré Maghan,F
+496,546,546,Gnankouman Doua,Soundjata,F
+496,546,546,Naré Maghan,Soundjata,F
+497,547,548,Dankaran Touman,Sassouma Bérété,F
+504,555,556,Sassouma Bérété,Sogolon,H
+505,557,557,Naré Maghan,Sassouma Bérété,N
+505,557,557,Naré Maghan,Sogolon,F
+505,557,557,Sassouma Bérété,Sogolon,H
+507,559,559,Sassouma Bérété,Soundjata,N
+512,564,564,Kolonkan,Sogolon,F
+516,568,568,Djamarou,Sogolon,F
+546,600,600,Balla Fasséké,Farakourou,F
+550,604,604,Sassouma Bérété,Sogolon,H
+562,616,616,Balla Fasséké,Farakourou,F
+565,619,619,Farakourou,Nounfaïri,F
+567,621,621,Farakourou,Sogolon,F
+569,623,623,Balla Fasséké,Gnankouman Doua,F
+586,641,641,Sogolon,Soundjata,F
+610,665,665,Sassouma Bérété,Soundjata,H
+614,669,669,Sogolon,Soundjata,F
+615,670,670,Dieu,Gnankouman Doua,N
+615,670,670,Dieu,Sassouma Bérété,N
+615,670,670,Dieu,Sogolon,F
+615,670,670,Gnankouman Doua,Sassouma Bérété,N
+615,670,670,Gnankouman Doua,Sogolon,F
+615,670,670,Sassouma Bérété,Sogolon,H
+621,676,676,Fran Kamara,Kamandjan,F
+621,676,676,Fran Kamara,Soundjata,F
+621,676,676,Kamandjan,Soundjata,F
+622,677,677,Manding Bory,Namandjé,F
+623,678,678,Balla Fasséké,Soundjata,F
+627,682,682,Farakourou,Soundjata,F
+630,685,685,Balla Fasséké,Soundjata,F
+631,686,686,Sogolon,Soundjata,F
+643,698,698,Manding Bory,Soundjata,F
+644,699,699,Fran Kamara,Kamandjan,F
+655,711,711,Sassouma Bérété,Soundjata,H
+669,728,728,Sogolon,Soundjata,F
+678,739,739,Sogolon,Soundjata,F
+702,765,766,Soumosso Konkomba,Soundjata,F
+716,780,781,Kolonkan,Soundjata,F
+722,787,787,Alexandre le Grand,Soundjata,N
+723,788,788,Alexandre le Grand,Soundjata,N
+729,794,794,Djamarou,Manding Bory,F
+732,797,797,Manding Bory,Namandjé,F
+732,797,797,Manding Bory,Naré Maghan,F
+732,797,797,Namandjé,Naré Maghan,F
+734,799,799,Namandjé,Sogolon,F
+737,802,802,Manding Bory,Soundjata,F
+738,803,804,Balla Fasséké,Sassouma Bérété,N
+738,803,804,Balla Fasséké,Sogolon,F
+738,803,804,Balla Fasséké,Soundjata,F
+738,803,804,Sassouma Bérété,Sogolon,H
+738,803,804,Sassouma Bérété,Soundjata,N
+738,803,804,Sogolon,Soundjata,F
+741,807,807,Balla Fasséké,Gnankouman Doua,F
+744,810,810,Sogolon,Soundjata,F
+752,818,818,Manding Bory,Soundjata,F
+754,820,820,Dankaran Touman,Soundjata,H
+758,825,825,Balla Fasséké,Soundjata,F
+777,846,846,Dankaran Touman,Sassouma Bérété,F
+786,855,855,Sassouma Bérété,Sogolon,H
+800,869,870,Sogolon,Soundjata,F
+802,872,872,Mansa Konkon,Sogolon,F
+806,876,876,Manding Bory,Sogolon,F
+806,876,876,Manding Bory,Soundjata,F
+806,876,876,Sogolon,Soundjata,F
+817,888,888,Manding Bory,Soundjata,F
+824,896,896,Manding Bory,Soundjata,F
+825,897,897,Mansa Konkon,Soundjata,N
+858,934,934,Mansa Konkon,Soundjata,H
+868,944,944,Fran Kamara,Soundjata,F
+869,945,945,Sogolon,Soundjata,F
+875,951,951,Fran Kamara,Manding Bory,F
+875,951,951,Fran Kamara,Soundjata,F
+875,951,951,Manding Bory,Soundjata,F
+878,954,954,Fran Kamara,Soundjata,F
+894,972,972,Soumaoro,Soundjata,N
+896,974,974,Soumaoro,Soundjata,N
+900,978,978,Alexandre le Grand,Soundjata,N
+902,980,980,Bida,Sogolon,N
+938,1016,1016,Sogolon,Soundjata,F
+950,1028,1028,Djamarou,Kolonkan,F
+960,1038,1038,Manding Bory,Soundjata,F
+961,1039,1039,Manding Bory,Soundjata,F
+968,1046,1046,Moussa Tounkara,Sogolon,F
+968,1046,1046,Moussa Tounkara,Soumaba Cissé,F
+968,1046,1046,Sogolon,Soumaba Cissé,F
+980,1058,1058,Bilali Bounama,Mahomet,F
+980,1058,1058,Bilali Bounama,Soundjata,N
+980,1058,1058,Mahomet,Soundjata,N
+981,1059,1059,Alexandre le Grand,Soumaoro,N
+996,1075,1075,Massiran,Sogolon,F
+999,1078,1078,Manding Bory,Soundjata,F
+1004,1083,1083,Massiran,Sogolon,F
+1005,1084,1084,Moussa Tounkara,Sogolon,F
+1008,1087,1087,Manding Bory,Soundjata,F
+1012,1091,1091,Moussa Tounkara,Soundjata,F
+1017,1096,1096,Moussa Tounkara,Soundjata,F
+1022,1102,1102,Dieu,Soundjata,F
+1053,1135,1135,Mamadou Lamine,Sia,F
+1060,1142,1142,Soumaoro,Soundjata,N
+1061,1143,1143,Dankaran Touman,Soumaoro,H
+1062,1144,1144,Balla Fasséké,Soumaoro,N
+1073,1155,1155,Balla Fasséké,Soumaoro,H
+1075,1157,1157,Nana Triban,Sassouma Bérété,F
+1076,1158,1158,Balla Fasséké,Soumaoro,H
+1112,1194,1194,Balla Fasséké,Dankaran Touman,N
+1112,1194,1194,Balla Fasséké,Naré Maghan,F
+1112,1194,1194,Balla Fasséké,Sassouma Bérété,N
+1112,1194,1194,Balla Fasséké,Soumaoro,H
+1112,1194,1194,Balla Fasséké,Soundjata,F
+1112,1194,1194,Dankaran Touman,Naré Maghan,N
+1112,1194,1194,Dankaran Touman,Sassouma Bérété,F
+1112,1194,1194,Dankaran Touman,Soumaoro,H
+1112,1194,1194,Dankaran Touman,Soundjata,H
+1112,1194,1194,Naré Maghan,Sassouma Bérété,N
+1112,1194,1194,Naré Maghan,Soumaoro,N
+1112,1194,1194,Naré Maghan,Soundjata,F
+1112,1194,1194,Sassouma Bérété,Soumaoro,N
+1112,1194,1194,Sassouma Bérété,Soundjata,N
+1112,1194,1194,Soumaoro,Soundjata,N
+1113,1195,1195,Soumaoro,Soundjata,H
+1146,1228,1228,Kassia,Soumaoro,F
+1147,1229,1229,Fakoli,Keleya,F
+1150,1232,1232,Keleya,Soumaoro,H
+1159,1241,1241,Dankaran Touman,Fakoli,F
+1159,1241,1241,Dankaran Touman,Soumaoro,H
+1159,1241,1241,Fakoli,Soumaoro,H
+1164,1246,1246,Dankaran Touman,Soumaoro,H
+1172,1254,1254,Dankaran Touman,Kountoun Manian,N
+1172,1254,1254,Dankaran Touman,Magnouma,N
+1172,1254,1254,Dankaran Touman,Mandjan Bérété,N
+1172,1254,1254,Dankaran Touman,Naré Maghan,N
+1172,1254,1254,Dankaran Touman,Sassouma Bérété,F
+1172,1254,1254,Dankaran Touman,Singbin Mara Cissé,N
+1172,1254,1254,Dankaran Touman,Siriman Touré,N
+1172,1254,1254,Kountoun Manian,Magnouma,N
+1172,1254,1254,Kountoun Manian,Mandjan Bérété,N
+1172,1254,1254,Kountoun Manian,Naré Maghan,F
+1172,1254,1254,Kountoun Manian,Sassouma Bérété,N
+1172,1254,1254,Kountoun Manian,Singbin Mara Cissé,N
+1172,1254,1254,Kountoun Manian,Siriman Touré,N
+1172,1254,1254,Magnouma,Mandjan Bérété,N
+1172,1254,1254,Magnouma,Naré Maghan,N
+1172,1254,1254,Magnouma,Sassouma Bérété,N
+1172,1254,1254,Magnouma,Singbin Mara Cissé,N
+1172,1254,1254,Magnouma,Siriman Touré,N
+1172,1254,1254,Mandjan Bérété,Naré Maghan,N
+1172,1254,1254,Mandjan Bérété,Sassouma Bérété,F
+1172,1254,1254,Mandjan Bérété,Singbin Mara Cissé,N
+1172,1254,1254,Mandjan Bérété,Siriman Touré,N
+1172,1254,1254,Naré Maghan,Sassouma Bérété,N
+1172,1254,1254,Naré Maghan,Singbin Mara Cissé,N
+1172,1254,1254,Naré Maghan,Siriman Touré,N
+1172,1254,1254,Sassouma Bérété,Singbin Mara Cissé,N
+1172,1254,1254,Sassouma Bérété,Siriman Touré,N
+1172,1254,1254,Singbin Mara Cissé,Siriman Touré,N
+1174,1256,1256,Fakoli,Soumaoro,H
+1181,1263,1263,Fakoli,Keleya,F
+1181,1263,1263,Fakoli,Soumaoro,N
+1181,1263,1263,Keleya,Soumaoro,N
+1182,1264,1264,Fakoli,Keleya,F
+1182,1264,1264,Fakoli,Soumaoro,H
+1182,1264,1264,Fakoli,Soundjata,F
+1182,1264,1264,Keleya,Soumaoro,H
+1182,1264,1264,Keleya,Soundjata,N
+1182,1264,1264,Soumaoro,Soundjata,N
+1189,1272,1272,Dankaran Touman,Soumaoro,H
+1189,1272,1272,Dankaran Touman,Soundjata,N
+1189,1272,1272,Soumaoro,Soundjata,H
+1194,1277,1277,Manding Bory,Sogolon,F
+1195,1278,1278,Manding Bory,Soundjata,F
+1196,1279,1279,Kolonkan,Soundjata,F
+1209,1292,1292,Manding Bory,Soundjata,F
+1226,1309,1309,Manding Bory,Sogolon,F
+1226,1309,1309,Manding Bory,Soundjata,F
+1226,1309,1309,Sogolon,Soundjata,F
+1227,1310,1310,Manding Bory,Soundjata,F
+1245,1330,1330,Dieu,Mandjan Bérété,N
+1245,1330,1330,Dieu,Sassouma Bérété,N
+1245,1330,1330,Dieu,Sogolon,N
+1245,1330,1330,Mandjan Bérété,Sassouma Bérété,F
+1245,1330,1330,Mandjan Bérété,Sogolon,F
+1245,1330,1330,Sassouma Bérété,Sogolon,N
+1267,1353,1353,Gnankouman Doua,Soumaoro,N
+1270,1356,1356,Kolonkan,Manding Bory,F
+1270,1356,1356,Kolonkan,Soundjata,F
+1270,1356,1356,Manding Bory,Soundjata,F
+1327,1416,1416,Moussa Tounkara,Soundjata,F
+1333,1422,1422,Moussa Tounkara,Soundjata,F
+1342,1431,1431,Soumaoro,Soundjata,H
+1347,1436,1436,Soumaoro,Soundjata,H
+1354,1443,1443,Fran Kamara,Soundjata,F
+1357,1446,1446,Alexandre le Grand,Mandjan Bérété,N
+1357,1446,1446,Alexandre le Grand,Singbin Mara Cissé,N
+1357,1446,1446,Alexandre le Grand,Soundjata,N
+1357,1446,1446,Mandjan Bérété,Singbin Mara Cissé,F
+1357,1446,1446,Mandjan Bérété,Soundjata,F
+1357,1446,1446,Singbin Mara Cissé,Soundjata,F
+1359,1448,1448,Soumaoro,Soundjata,H
+1362,1451,1451,Fakoli,Soumaoro,H
+1365,1454,1454,Fran Kamara,Soumaoro,H
+1365,1454,1454,Fran Kamara,Soundjata,F
+1365,1454,1454,Soumaoro,Soundjata,N
+1367,1456,1456,Fran Kamara,Soundjata,F
+1368,1457,1457,Sosso-Balla,Soumaoro,F
+1368,1457,1457,Sosso-Balla,Soundjata,H
+1368,1457,1457,Soumaoro,Soundjata,H
+1369,1458,1458,Sosso-Balla,Soundjata,N
+1374,1463,1463,Sosso-Balla,Soundjata,H
+1387,1476,1476,Sosso-Balla,Soundjata,H
+1392,1481,1481,Sosso-Balla,Soundjata,H
+1394,1483,1483,Sosso-Balla,Soundjata,H
+1401,1490,1490,Fran Kamara,Soundjata,F
+1403,1492,1492,Fran Kamara,Soundjata,F
+1407,1496,1496,Soumaoro,Soundjata,H
+1415,1504,1504,Soumaoro,Soundjata,H
+1418,1507,1507,Soumaoro,Soundjata,H
+1421,1510,1510,Soumaoro,Soundjata,H
+1432,1521,1521,Soumaoro,Soundjata,H
+1434,1523,1523,Soumaoro,Soundjata,H
+1437,1526,1526,Soumaoro,Soundjata,H
+1439,1528,1528,Sosso-Balla,Soundjata,H
+1447,1536,1536,Soumaoro,Soundjata,H
+1449,1538,1538,Soumaoro,Soundjata,H
+1452,1541,1541,Soumaoro,Soundjata,H
+1455,1545,1546,Soumaoro,Soundjata,H
+1467,1558,1558,Fran Kamara,Manding Bory,F
+1481,1572,1572,Fran Kamara,Soundjata,F
+1485,1576,1576,Soumaoro,Soundjata,H
+1488,1579,1579,Soumaoro,Soundjata,N
+1499,1590,1590,Fran Kamara,Soundjata,F
+1501,1592,1592,Fran Kamara,Soundjata,F
+1525,1617,1617,Soumaoro,Soundjata,H
+1528,1620,1621,Kamandjan,Soundjata,F
+1529,1622,1622,Fran Kamara,Kamandjan,F
+1530,1623,1624,Dalikïmbon,Sinikïmbon,F
+1532,1626,1626,Fakoli,Soumaoro,N
+1534,1628,1628,Djobba,Soundjata,N
+1544,1638,1638,Siara Kouman Konaté,Soundjata,F
+1547,1641,1642,Faony Kondé,Sogolon,N
+1555,1650,1652,Dalikïmbon,Kamandjan,F
+1563,1660,1660,Naré Maghan,Soundjata,F
+1583,1681,1681,Balla Fasséké,Nana Triban,F
+1588,1686,1686,Soumaoro,Soundjata,H
+1592,1690,1690,Balla Fasséké,Nana Triban,F
+1592,1690,1690,Balla Fasséké,Soundjata,F
+1592,1690,1690,Nana Triban,Soundjata,F
+1593,1691,1691,Fran Kamara,Soumaoro,N
+1593,1691,1691,Fran Kamara,Soundjata,F
+1593,1691,1691,Soumaoro,Soundjata,H
+1597,1695,1695,Balla Fasséké,Soundjata,F
+1599,1697,1697,Soumaoro,Soundjata,H
+1601,1699,1699,Sassouma Bérété,Soundjata,H
+1618,1717,1717,Balla Fasséké,Soumaoro,H
+1637,1736,1736,Soumaoro,Soundjata,H
+1638,1737,1737,Balla Fasséké,Soundjata,F
+1641,1740,1741,Fran Kamara,Sinikïmbon,N
+1655,1756,1756,Balla Fasséké,Kamandjan,F
+1677,1778,1778,Soumaoro,Soundjata,H
+1681,1782,1783,Soumaoro,Soundjata,H
+1682,1784,1784,Soumaoro,Soundjata,H
+1685,1787,1787,Soumaoro,Soundjata,H
+1709,1812,1812,Soumaoro,Soundjata,H
+1711,1814,1814,Fakoli,Soumaoro,H
+1711,1814,1814,Fakoli,Soundjata,F
+1711,1814,1814,Soumaoro,Soundjata,N
+1714,1817,1817,Fakoli,Soundjata,F
+1715,1818,1818,Fakoli,Soundjata,F
+1718,1821,1821,Kassia,Soumaoro,F
+1719,1822,1822,Keleya,Soumaoro,H
+1724,1827,1828,Fakoli,Soumaoro,H
+1731,1835,1835,Fakoli,Soundjata,F
+1732,1836,1836,Fakoli,Soundjata,F
+1733,1837,1837,Soumaoro,Soundjata,H
+1740,1844,1845,Balla Fasséké,Soundjata,F
+1774,1880,1880,Naré Maghan,Sogolon,F
+1783,1889,1889,Balla Fasséké,Soundjata,F
+1784,1890,1890,Fakoli,Soumaoro,H
+1784,1890,1890,Fakoli,Soundjata,F
+1784,1890,1890,Soumaoro,Soundjata,H
+1787,1893,1893,Manding Bory,Nana Triban,F
+1787,1893,1893,Manding Bory,Soundjata,F
+1787,1893,1893,Nana Triban,Soundjata,F
+1792,1898,1899,Nana Triban,Soumaoro,H
+1793,1900,1900,Nana Triban,Soumaoro,H
+1794,1901,1901,Balla Fasséké,Nana Triban,F
+1794,1901,1901,Balla Fasséké,Soumaoro,H
+1794,1901,1901,Balla Fasséké,Soundjata,F
+1794,1901,1901,Nana Triban,Soumaoro,H
+1794,1901,1901,Nana Triban,Soundjata,F
+1794,1901,1901,Soumaoro,Soundjata,H
+1795,1902,1902,Soumaoro,Soundjata,H
+1799,1906,1906,Fakoli,Kamandjan,F
+1799,1906,1906,Fakoli,Soundjata,F
+1799,1906,1906,Kamandjan,Soundjata,F
+1809,1918,1918,Fakoli,Manding Bory,F
+1809,1918,1918,Fakoli,Soumaoro,H
+1809,1918,1918,Fakoli,Soundjata,F
+1809,1918,1918,Manding Bory,Soumaoro,N
+1809,1918,1918,Manding Bory,Soundjata,F
+1809,1918,1918,Soumaoro,Soundjata,H
+1813,1922,1922,Fakoli,Soundjata,F
+1816,1925,1925,Soumaoro,Soundjata,H
+1835,1945,1945,Soumaoro,Soundjata,H
+1837,1947,1947,Fakoli,Soundjata,F
+1840,1951,1951,Fakoli,Soundjata,F
+1842,1953,1953,Fakoli,Soundjata,F
+1849,1960,1960,Fakoli,Soundjata,F
+1851,1962,1962,Fakoli,Soundjata,F
+1854,1965,1965,Soumaoro,Soundjata,H
+1855,1966,1967,Fakoli,Soundjata,F
+1866,1978,1979,Fakoli,Soundjata,F
+1869,1982,1982,Fakoli,Soumaoro,H
+1879,1992,1992,Fakoli,Soundjata,F
+1882,1995,1995,Fakoli,Soumaoro,H
+1882,1995,1995,Fakoli,Soundjata,F
+1882,1995,1995,Soumaoro,Soundjata,H
+1883,1996,1996,Fakoli,Soumaoro,H
+1886,1999,2000,Fakoli,Soumaoro,H
+1886,1999,2000,Fakoli,Soundjata,F
+1886,1999,2000,Soumaoro,Soundjata,H
+1894,2008,2009,Soumaoro,Soundjata,H
+1898,2013,2013,Fakoli,Sosso-Balla,H
+1904,2019,2019,Fakoli,Soundjata,F
+1911,2026,2026,Soumaoro,Soundjata,H
+1919,2034,2034,Noumounkeba,Soundjata,H
+1921,2036,2036,Soumaoro,Soundjata,H
+1949,2065,2065,Soumaoro,Soundjata,H
+1954,2071,2071,Soumaoro,Soundjata,H
+1955,2072,2072,Balla Fasséké,Soumaoro,H
+1955,2072,2072,Balla Fasséké,Soundjata,F
+1955,2072,2072,Soumaoro,Soundjata,H
+1957,2074,2074,Soumaoro,Soundjata,H
+1958,2075,2075,Balla Fasséké,Soumaoro,H
+1962,2079,2079,Soumaoro,Soundjata,H
+1978,2095,2095,Soumaoro,Soundjata,H
+1982,2099,2099,Soumaoro,Soundjata,H
+1998,2115,2115,Fakoli,Fran Kamara,F
+1998,2115,2115,Fakoli,Soundjata,F
+1998,2115,2115,Fran Kamara,Soundjata,F
+2005,2122,2122,Kita Mansa,Soundjata,H
+2011,2128,2128,Balla Fasséké,Soundjata,F
+2025,2142,2142,Mansa Kourou,Soundjata,F
+2026,2143,2143,Balla Fasséké,Soundjata,F
+2027,2144,2144,Balla Fasséké,Soundjata,F
+2038,2155,2155,Fakoli,Fran Kamara,F
+2040,2157,2157,Kamandjan,Manding Bory,F
+2043,2160,2160,Kondolon,Sané,F
+2045,2162,2162,Sogolon,Soundjata,F
+2047,2164,2164,Balla Fasséké,Soundjata,F
+2072,2191,2191,Fakoli,Fran Kamara,F
+2073,2192,2192,Kamandjan,Soundjata,F
+2074,2193,2193,Niagalin M'Bali Faly,Sounoumba Traoré,F
+2085,2204,2204,Balla Fasséké,Soundjata,F
+2088,2207,2207,Balla Fasséké,Dieu,N
+2088,2207,2207,Balla Fasséké,Soundjata,F
+2088,2207,2207,Dieu,Soundjata,N
+2091,2210,2210,Fakoli,Soundjata,F
+2096,2215,2215,Soumaoro,Soundjata,H
+2098,2217,2217,Kamandjan,Soundjata,F
+2099,2218,2218,Kamandjan,Soundjata,F
+2167,2286,2286,Sosso-Balla,Soumaoro,F
+2167,2286,2286,Sosso-Balla,Soundjata,H
+2167,2286,2286,Soumaoro,Soundjata,H
+2171,2290,2290,Dieu,Soumaoro,N
+2175,2294,2294,Balla Fasséké,Soundjata,F
+2186,2305,2305,Kamandjan,Soundjata,F
+2187,2306,2306,Fran Kamara,Soundjata,F
+2196,2315,2315,Naré Maghan,Sogolon,F
+2200,2319,2319,Fakoli,Soundjata,F
+2202,2321,2321,Fakoli,Soundjata,F
+2205,2324,2324,Balla Fasséké,Soundjata,F
+2220,2339,2339,Balla Fasséké,Soundjata,F
+2221,2340,2340,Alexandre le Grand,Balla Fasséké,N
+2221,2340,2340,Alexandre le Grand,Soundjata,N
+2221,2340,2340,Balla Fasséké,Soundjata,F
+2227,2346,2346,Soumaoro,Soundjata,H
+2243,2362,2362,Dieu,Soundjata,N
+2253,2373,2373,Sosso-Balla,Soundjata,H
+2275,2396,2396,Manding Bory,Soundjata,F
+2283,2404,2404,Fakoli,Soumaoro,H
+2286,2407,2407,Dieu,Soundjata,F
+2336,2458,2458,Dieu,Kankou Moussa,F
+2337,2459,2459,Fadima Moussa,Mansa Samanka,N
+2337,2459,2459,Fadima Moussa,Soundjata,N
+2337,2459,2459,Mansa Samanka,Soundjata,N
+2343,2465,2469,Djolofin Mansa,Fakoli,N
+2343,2465,2469,Djolofin Mansa,Soumaoro,N
+2343,2465,2469,Djolofin Mansa,Soundjata,H
+2343,2465,2469,Fakoli,Soumaoro,N
+2343,2465,2469,Fakoli,Soundjata,F
+2343,2465,2469,Soumaoro,Soundjata,N
+2358,2484,2484,Djeli Mamadou Kouyaté,Kankou Moussa,N

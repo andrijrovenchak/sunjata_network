@@ -1,0 +1,1201 @@
+{
+ "Soundjata": {
+  "Bamana Name": "Sunjata",
+  "French synonyms": [
+   "Djata",
+   "Sogolon Djata",
+   "Mari Djata",
+   "Maghan Soundjata",
+   "Sondjata",
+   "Manding-Diara",
+   "lion du Manding",
+   "Nare Maghan Djata",
+   "Sogo Sogo Simbon Salaba",
+   "Na'Kamma",
+   "Maghan",
+   "Maghan Sondjata",
+   "Nard Maghan Djata",
+   "Soun-Djata",
+   "fils de Sogolon",
+   "fils du Buffle",
+   "fils du Lion",
+   "l'Enfant de Sogolon",
+   "enfant-lion"
+  ],
+  "Bamana synonyms": [
+   "Jata",
+   "Sogolon Jata",
+   "Mari Jata",
+   "Magan Sunjata",
+   "Sonjata",
+   "Manden Jarakɛba",
+   "Manden Waraba",
+   "Nare Magan Jata",
+   "Sogosogo Sinbon Salaba",
+   "Nakanma",
+   "Magan",
+   "Sogolon denkɛ",
+   "Sogolon den",
+   "Sigimuso Denkɛ",
+   "Waraba Den",
+   "Sounjata"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Epithets \"fils de Sogolon\", \"fils du Buffle/du Lion\" were added as aliases (coreference)."
+ },
+ "Sogolon": {
+  "Bamana Name": "Sogolon",
+  "French synonyms": [
+   "Sogolon Kèdjou",
+   "Sogolon Kedjou",
+   "la femme-buffle",
+   "Sogolon Kondouto"
+  ],
+  "Bamana synonyms": [
+   "Sogolon Keju",
+   "Sigimuso",
+   "Sogolon Kudutɔ"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Kondouto / Kudutɔ = \"la bossue\" (hunchback)."
+ },
+ "Soumaoro": {
+  "Bamana Name": "Sumaworo",
+  "French synonyms": [
+   "Soumaoro Kanté",
+   "Sosso-Soumaoro",
+   "roi-sorcier"
+  ],
+  "Bamana synonyms": [
+   "Sumaworo Kante",
+   "Soso Sumaworo"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi",
+   "Forgeron",
+   "Sorcier"
+  ]
+ },
+ "Balla Fasséké": {
+  "Bamana Name": "Bala Faseke",
+  "French synonyms": [
+   "Balla Fasséké Kouyaté",
+   "Fasséké",
+   "Balla"
+  ],
+  "Bamana synonyms": [
+   "Bala Faseke Kuyate",
+   "Faseke",
+   "Bala Fasakɛ",
+   "Bala"
+  ],
+  "type": "character",
+  "roles": [
+   "Griot"
+  ],
+  "notes": "Bare \"Balla\"/\"Bala\" is also used for Sosso-Balla (ambiguous). Bamana bare \"Bala\" is matched only when capitalized (lowercase bala = balafon)."
+ },
+ "Naré Maghan": {
+  "Bamana Name": "Nare Magan",
+  "French synonyms": [
+   "Maghan Kon Fatta",
+   "Naré Maghan Kon Fatta",
+   "Frako Maghan Keigu",
+   "Maghan le beau",
+   "Maghan",
+   "Frako Maghan Keign",
+   "Beau Maghan"
+  ],
+  "Bamana synonyms": [
+   "Magan Kɔnfata",
+   "Nare Magan Kɔnfata",
+   "Farakɔ Magan Cɛɲi",
+   "Magan",
+   "Farakɔrɔ Magan Keɲi"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Bare \"Maghan\"/\"Magan\" is also used for Soundjata (e.g. \"Maghan Soundjata\"); bare occurrences are flagged ambiguous in the mentions table."
+ },
+ "Sassouma Bérété": {
+  "Bamana Name": "Sasuma Berete",
+  "French synonyms": [
+   "Sassouma"
+  ],
+  "Bamana synonyms": [
+   "Sasuma"
+  ],
+  "type": "character",
+  "roles": [
+   "Reine-mère"
+  ],
+  "notes": "The alias \"la reine-mère\" was removed: it is matched as the role \"Reine-mère\". In the text (rows ~547-572) it refers to Sassouma."
+ },
+ "Dankaran Touman": {
+  "Bamana Name": "Dankaran Tuman",
+  "French synonyms": [
+   "Dankaran"
+  ],
+  "Bamana synonyms": [
+   "Dankaran",
+   "Dakaran",
+   "Dankaran Tuma"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Manding Bory": {
+  "Bamana Name": "Manden Bori",
+  "French synonyms": [
+   "Boukari",
+   "Manding Boukary",
+   "Manding Boukari",
+   "Manding Gory",
+   "Manding Bakary"
+  ],
+  "Bamana synonyms": [
+   "Bukari",
+   "Manden Bukari",
+   "Mande Bori",
+   "Mande Bakari"
+  ],
+  "type": "character",
+  "roles": []
+ },
+ "Kolonkan": {
+  "Bamana Name": "Kolonkan",
+  "French synonyms": [
+   "Sogolon-Kolonkan",
+   "Koloukan"
+  ],
+  "Bamana synonyms": [
+   "Sogolon Kolonkan"
+  ],
+  "type": "character",
+  "roles": [
+   "Princesse"
+  ],
+ },
+ "Djamarou": {
+  "Bamana Name": "Jamaru",
+  "French synonyms": [
+   "Sogolon-Djamarou"
+  ],
+  "Bamana synonyms": [
+   "Sogolon Jamaru"
+  ],
+  "type": "character",
+  "roles": [
+   "Princesse"
+  ]
+ },
+ "Nana Triban": {
+  "Bamana Name": "Nana Tiriban",
+  "French synonyms": [
+   "Triban"
+  ],
+  "Bamana synonyms": [
+   "Tiriban"
+  ],
+  "type": "character",
+  "roles": [
+   "Princesse"
+  ]
+ },
+ "Namandjé": {
+  "Bamana Name": "Namanjɛ",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Third wife of Naré Maghan, mother of Manding Bory."
+ },
+ "Gnankouman Doua": {
+  "Bamana Name": "Ɲankuman Duwa",
+  "French synonyms": [
+   "Doua"
+  ],
+  "Bamana synonyms": [
+   "Duwa"
+  ],
+  "type": "character",
+  "roles": [
+   "Griot"
+  ]
+ },
+ "Fakoli": {
+  "Bamana Name": "Fakoli",
+  "French synonyms": [
+   "Fakoli Koroma",
+   "Fakoli Dà-Ba",
+   "Fakoli à la grande bouche",
+   "l'époux de Keleya"
+  ],
+  "Bamana synonyms": [
+   "Fakoli Koroma",
+   "Fakoli Daba",
+   "Keleya cɛ"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi",
+   "Forgeron",
+   "Chef de guerre"
+  ],
+  "notes": "\"l'époux de Keleya\" / \"Keleya cɛ\" = Fakoli (row 1996)."
+ },
+ "Fran Kamara": {
+  "Bamana Name": "Faran Kamara",
+  "French synonyms": [
+   "Tabon Wana",
+   "Tabon Wana Fran Kamara"
+  ],
+  "Bamana synonyms": [
+   "Tabon Ŋana",
+   "Tabon Dana"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Kamandjan": {
+  "Bamana Name": "Kamanjan",
+  "French synonyms": [
+   "Kamandjou",
+   "Kamandjan Kamara",
+   "Sidi Kamandjan"
+  ],
+  "Bamana synonyms": [
+   "Kamajan",
+   "Kamanjan Kamara",
+   "Sibi Kamanjan"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Soumaba Cissé": {
+  "Bamana Name": "Sumaba Sise",
+  "French synonyms": [
+   "Soumala Cissé",
+   "Soumala",
+   "Soumaba"
+  ],
+  "Bamana synonyms": [
+   "Sumala Sise",
+   "Sumaba"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Moussa Tounkara": {
+  "Bamana Name": "Musa Tunkara",
+  "French synonyms": [
+   "Mansa Tounkara",
+   "Mema Moussa Tounkara",
+   "Tounkara"
+  ],
+  "Bamana synonyms": [
+   "Masa Tunkara",
+   "Tunkara"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Bare \"Tounkara\" is also a clan name."
+ },
+ "Mansa Konkon": {
+  "Bamana Name": "Masa Konkon",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi",
+   "Sorcier"
+  ]
+ },
+ "Soumosso Konkomba": {
+  "Bamana Name": "Sumuso Kɔnkɔnba",
+  "French synonyms": [
+   "Soumousso Konkomba"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Sorcière"
+  ]
+ },
+ "Gnèmo Diarra": {
+  "Bamana Name": "Ɲɛmo Jara",
+  "French synonyms": [
+   "Do Mansa Gnèmo Diarra"
+  ],
+  "Bamana synonyms": [
+   "Do Masa Ɲɛmo Jara"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Farakourou": {
+  "Bamana Name": "Farakuru",
+  "French synonyms": [
+   "le maître des forges"
+  ],
+  "Bamana synonyms": [
+   "numukuntigi"
+  ],
+  "type": "character",
+  "roles": [
+   "Forgeron",
+   "Devin"
+  ]
+ },
+ "Nounfaïri": {
+  "Bamana Name": "Nunfayiri",
+  "French synonyms": [
+   "Noun Faïri"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Forgeron",
+   "Devin"
+  ]
+ },
+ "Noumounkeba": {
+  "Bamana Name": "Numukɛba",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Tribal chief who led the defense of Sosso (rows 2027-2066); the Bamana form numukɛba also means \"great smith\"."
+ },
+ "Mamadi Kani": {
+  "Bamana Name": "Mamadi Kani",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi",
+   "Chasseur"
+  ]
+ },
+ "Kalabi Bomba": {
+  "Bamana Name": "Kalabi Bonba",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Lahilatoul Kalabi": {
+  "Bamana Name": "Lahilatuli Kalabi",
+  "French synonyms": [
+   "Lahibatoul Kalabi"
+  ],
+  "Bamana synonyms": [
+   "Lahibatuli Kalabi"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Genealogy (rows 65-74): Lawalo > Latal Kalabi > Damai Kalabi > Lahilatoul Kalabi > Kalabi Bomba (elder) and Kalabi Daman (younger) > ... Mamadi Kani. These are distinct individuals, not spelling variants."
+ },
+ "Latal Kalabi": {
+  "Bamana Name": "Latali Kalabi",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Bilali Bounama": {
+  "Bamana Name": "Bilali Bunama",
+  "French synonyms": [
+   "Bilali"
+  ],
+  "Bamana synonyms": [
+   "Bilali"
+  ],
+  "type": "character",
+  "roles": [
+   "Ancêtre"
+  ]
+ },
+ "Siara Kouman Konaté": {
+  "Bamana Name": "Siyara Kuman Konate",
+  "French synonyms": [
+   "Siara Kouman"
+  ],
+  "Bamana synonyms": [
+   "Siyara Kuman"
+  ],
+  "type": "character",
+  "roles": [
+   "Ancêtre"
+  ]
+ },
+ "Massiran": {
+  "Bamana Name": "Masiran",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Alexandre le Grand": {
+  "Bamana Name": "Alɛkizandiri Legaran",
+  "French synonyms": [
+   "Doul Kar Nain",
+   "Alexandre",
+   "Djoul Kara Naïni",
+   "Djoulou Kara Naïni",
+   "Djoulou Karo Naïni",
+   "Doul Kar Naïn",
+   "Kara Naïn"
+  ],
+  "Bamana synonyms": [
+   "Julu Kara Nɛni",
+   "Julu Kara Neni",
+   "Julu Kara Nani",
+   "Dul Kara Nɛn",
+   "Alɛkisandiri",
+   "Alɛkizandiri"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Djoulou Kara Naïni = Dhul-Qarnayn, the name Muslims give Alexander (editor's note, row 786)."
+ },
+ "Oulamba": {
+  "Bamana Name": "Wulanba",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Chasseur"
+  ]
+ },
+ "Oulani": {
+  "Bamana Name": "Wulani",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Chasseur"
+  ]
+ },
+ "Kassia": {
+  "Bamana Name": "Kasiya",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Kountoun Manian": {
+  "Bamana Name": "Kuntun Maniyan",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Griot"
+  ]
+ },
+ "Mandjan Bérété": {
+  "Bamana Name": "Manjan Berete",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Brother of Sassouma (row 1254)."
+ },
+ "Singbin Mara Cissé": {
+  "Bamana Name": "Singibin Mara Sise",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Marabout"
+  ]
+ },
+ "Siriman Touré": {
+  "Bamana Name": "Siriman Ture",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Marabout"
+  ]
+ },
+ "Magnouma": {
+  "Bamana Name": "Maɲuma",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Woman at Naré Maghan's court (row 1254); not a marabout."
+ },
+ "Djeli Kedian Kouyaté": {
+  "Bamana Name": "Jelikɛjan Kuyate",
+  "French synonyms": [
+   "Djeli Kedian"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Griot"
+  ]
+ },
+ "Bintou Kouyaté": {
+  "Bamana Name": "Bintu Kuyate",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Djeli Mamadou Kouyaté": {
+  "Bamana Name": "Jeli Mamadu Kuyate",
+  "French synonyms": [
+   "Djeli Mamoudou Kouyaté",
+   "Mamoudou Kouyaté",
+   "Mamadou Kouyaté"
+  ],
+  "Bamana synonyms": [
+   "Jeli Mamadi Kuyate",
+   "Mamadi Kuyate",
+   "Jeli Mamadi",
+   "Mamadu Kuyate"
+  ],
+  "type": "character",
+  "roles": [
+   "Griot"
+  ]
+ },
+ "Lawalo": {
+  "Bamana Name": "Lawalo",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Damai Kalabi": {
+  "Bamana Name": "Damali Kalabi",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Kalabi Daman": {
+  "Bamana Name": "Kalabi Doman",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Kani Sïmbon": {
+  "Bamana Name": "Kani Sinbon",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Kanignogo Sïmbon": {
+  "Bamana Name": "Kaniɲɔgɔn Sinbon",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Kabala Sïmbon": {
+  "Bamana Name": "Kabala Sinbon",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Bamari Tagnogokelin": {
+  "Bamana Name": "Bamari Taɲɔgɔnkelen",
+  "French synonyms": [
+   "Sïmbon Bamari Tagnogokelin",
+   "Bamari Tagnogo Kélin",
+   "Bamarin Tagnokelin",
+   "Bamarin",
+   "Tagnokelin"
+  ],
+  "Bamana synonyms": [
+   "Sinbon Bamari Taɲɔgɔnkelen",
+   "Bamari",
+   "Taɲɔgɔnkelen"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "M'Bali Néné": {
+  "Bamana Name": "Nbali Nene",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Bello": {
+  "Bamana Name": "Belo",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Bello Balzan": {
+  "Bamana Name": "Belo Bakuwon",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Bida": {
+  "Bamana Name": "Bida",
+  "French synonyms": [
+   "le grand serpent de Wagadou",
+   "serpent-Bida",
+   "serpent Bida"
+  ],
+  "Bamana synonyms": [
+   "Bida sa belebele"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Mythical serpent of the Wagadou forest."
+ },
+ "Sia": {
+  "Bamana Name": "Siya",
+  "French synonyms": [
+   "la belle Sia"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Mamadou Lamine": {
+  "Bamana Name": "Mamadu Lamini",
+  "French synonyms": [
+   "Ahmadou le Taciturne"
+  ],
+  "Bamana synonyms": [
+   "Ahamadu Nijugu"
+  ],
+  "type": "character",
+  "roles": []
+ },
+ "Bemba Kanda": {
+  "Bamana Name": "Bɛnba Kanda",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": []
+ },
+ "Djolofin Mansa": {
+  "Bamana Name": "Jɔlɔfin Mansa",
+  "French synonyms": [
+   "roi du Sénégal"
+  ],
+  "Bamana synonyms": [
+   "Jolofin masa"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King of Senegal defeated by Djata."
+ },
+ "Mansa Samanka": {
+  "Bamana Name": "Masa Samanka",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Fadima Moussa": {
+  "Bamana Name": "Fadima Musa",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ]
+ },
+ "Dalikïmbon": {
+  "Bamana Name": "Dalikinbon",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Dalikinbo"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Dynastic title of the first king of the Kamara. The text also calls Kamandjan the father of the Kamara Dalikïmbon; the two are kept as separate characters."
+ },
+ "Sinikïmbon": {
+  "Bamana Name": "Sinikinbon",
+  "French synonyms": [
+   "Sininkïmbon"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi",
+   "Forgeron"
+  ],
+  "notes": "Dynastic title of the second Kamara king (king of the Kamara smiths)."
+ },
+ "Keleya": {
+  "Bamana Name": "Keleya",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Fakoli's wife (row ~1202). The same string is also a place name (Keyla/Keyila), so mentions are ambiguous with the village. Lowercase \"keleya\" (= jealousy, e.g. rows 673, 1417) is deliberately not matched."
+ },
+ "Kondolon": {
+  "Bamana Name": "Kɔndɔrɔn",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Kɔndɔrɔ"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Divinity of the hunt (row 101); invoked together with Sané in the hunters' oath."
+ },
+ "Sané": {
+  "Bamana Name": "Sane",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [],
+  "notes": "Inseparable companion of Kondolon (row 102)."
+ },
+ "Sosso-Balla": {
+  "Bamana Name": "Soso Bala",
+  "French synonyms": [
+   "Sosso Balla",
+   "Balla"
+  ],
+  "Bamana synonyms": [
+   "Bala"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Son of Soumaoro (row 1457). Bare \"Balla\"/\"Bala\" is also used for Balla Fasséké and is flagged ambiguous."
+ },
+ "Faony Kondé": {
+  "Bamana Name": "Fawoni Kɔnde",
+  "French synonyms": [
+   "Faony Diarra",
+   "Faony"
+  ],
+  "Bamana synonyms": [
+   "Fawoni Jara",
+   "Fawoni"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King of Do and Kri (rows 1641, 1644). Kept separate from Gnèmo Diarra, the king of Do named in the early part of the text."
+ },
+ "Oumalé Kondé": {
+  "Bamana Name": "Umale Kɔnde",
+  "French synonyms": [
+   "Mansa Oumalé Kondé"
+  ],
+  "Bamana synonyms": [
+   "Masa Umale Kɔnde"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Named in a praise poem on Do (rows 381-382). Relation to Faony Kondé / Gnèmo Diarra unclear."
+ },
+ "Niagalin M'Bali Faly": {
+  "Bamana Name": "Ɲagalin Unbali Fali",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Chasseur"
+  ],
+  "notes": "Hunter of Sibi, founder of Kà-ba (row 2193)."
+ },
+ "Sounoumba Traoré": {
+  "Bamana Name": "Sununba Tarawore",
+  "French synonyms": [
+   "Sounoumba"
+  ],
+  "Bamana synonyms": [
+   "Sununba"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Fisherman, co-founder of Kà-ba (row 2193)."
+ },
+ "Kita Mansa": {
+  "Bamana Name": "Kitamasa",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Kita Masa"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King of Kita (row 2116)."
+ },
+ "Mansa Kourou": {
+  "Bamana Name": "Mansa Kuru",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Masa Kuru"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King who received Djata (row 2142)."
+ },
+ "Mansa Traoré": {
+  "Bamana Name": "Mansa Tarawore",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Masa Tarawore"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King of the Traoré tribe (row 1646)."
+ },
+ "Kankou Moussa": {
+  "Bamana Name": "Kankun Musa",
+  "French synonyms": [
+   "Mansa Moussa",
+   "Hidji Mansa Moussa",
+   "Kanku Moussa"
+  ],
+  "Bamana synonyms": [
+   "Kankan Musa",
+   "Kanku Musa",
+   "Masa Musa",
+   "Hiji Masa Musa"
+  ],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "Historical emperor (14th c.), mentioned in the editor's notes and closing praise. Distinct from \"Fadima Moussa\"."
+ },
+ "Dieu": {
+  "Bamana Name": "Ala",
+  "French synonyms": [
+   "Allah",
+   "Tout-Puissant",
+   "Dieu Tout-Puissant",
+   "Allah Tout-Puissant"
+  ],
+  "Bamana synonyms": [
+   "Ala Taala",
+   "Masa Taala",
+   "Masaba Ala",
+   "Mari Taala"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "Deity. Includes liturgical uses (\"Dieu soit loué\"); filter by hand if only narrative agents are wanted."
+ },
+ "Mahomet": {
+  "Bamana Name": "Alakira Mohamadu",
+  "French synonyms": [
+   "le Prophète",
+   "Prophète",
+   "Mohammadou",
+   "Prophète d'Allah"
+  ],
+  "Bamana synonyms": [
+   "Alakira",
+   "Mohamadu"
+  ],
+  "type": "character",
+  "roles": [],
+  "notes": "The Prophet Muhammad."
+ },
+ "Roi": {
+  "Bamana Name": "Masakɛ",
+  "French synonyms": [
+   "souverain"
+  ],
+  "Bamana synonyms": [
+   "Mansa",
+   "Fama"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Reine": {
+  "Bamana Name": "Masamuso",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "Masamusoba"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Reine-mère": {
+  "Bamana Name": "Masakɛ Bamuso",
+  "French synonyms": [
+   "reine mère"
+  ],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": [],
+  "notes": "In rows ~547-572 this denotes Sassouma. Bare Bamana \"bamuso\" just means \"mother\"."
+ },
+ "Griot": {
+  "Bamana Name": "Jeli",
+  "French synonyms": [
+   "maître de la parole",
+   "Djeli"
+  ],
+  "Bamana synonyms": [
+   "jelikɛ",
+   "kumadonso",
+   "Belen-Tigui"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Chasseur": {
+  "Bamana Name": "Donsokɛ",
+  "French synonyms": [
+   "Maître Sïmbon"
+  ],
+  "Bamana synonyms": [
+   "Donso",
+   "Sinbonkaramɔgɔba"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Devin": {
+  "Bamana Name": "Filɛlikɛla",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": []
+ },
+ "Forgeron": {
+  "Bamana Name": "Numukɛ",
+  "French synonyms": [
+   "forgeron-devin"
+  ],
+  "Bamana synonyms": [
+   "numu",
+   "numukɛ filɛlikɛla"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Sorcier": {
+  "Bamana Name": "Subaga",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "domakɛ"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Sorcière": {
+  "Bamana Name": "Subagamuso",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "ɲɛganmuso"
+  ],
+  "type": "role",
+  "roles": [],
+  "notes": "\"les neuf sorcières du Manding\" = ɲɛganmuso / subagamuso."
+ },
+ "Marabout": {
+  "Bamana Name": "Mɔrikɛ",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "mori"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Sofa": {
+  "Bamana Name": "Sofa",
+  "French synonyms": [
+   "soldat",
+   "guerrier"
+  ],
+  "Bamana synonyms": [
+   "sɔrɔdasi",
+   "kɛlɛdɛn"
+  ],
+  "type": "role",
+  "roles": [],
+  "notes": "\"sofa\" = warrior of the army (kept as loanword in the French text)."
+ },
+ "Cavalier": {
+  "Bamana Name": "Sotigi",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": []
+ },
+ "Esclave": {
+  "Bamana Name": "Jɔn",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": [],
+  "notes": "Same Bamana word (jɔn) as Captif: ambiguous by design."
+ },
+ "Captif": {
+  "Bamana Name": "Jɔn",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": [],
+  "notes": "Same Bamana word (jɔn) as Esclave: ambiguous by design."
+ },
+ "Ancêtre": {
+  "Bamana Name": "Bɛnbakɛ",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "bɛnba"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Djinn": {
+  "Bamana Name": "Jinɛ",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": [],
+  "notes": "Category of supernatural beings."
+ },
+ "Génie": {
+  "Bamana Name": "Sigifɛn",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": [],
+  "notes": "Bamana sigifɛn(w) co-occurs with French \"génie(s)\" (bush spirits); treated as one role."
+ },
+ "Prince": {
+  "Bamana Name": "Masaden",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": []
+ },
+ "Princesse": {
+  "Bamana Name": "Masamusonin",
+  "French synonyms": [],
+  "Bamana synonyms": [
+   "masadenmusonin"
+  ],
+  "type": "role",
+  "roles": []
+ },
+ "Farin": {
+  "Bamana Name": "Farin",
+  "French synonyms": [
+   "Ké-Farin"
+  ],
+  "Bamana synonyms": [
+   "Kefarin"
+  ],
+  "type": "role",
+  "roles": [],
+  "notes": "Military-governor title. The French text only glosses it (rows 1773-1774); Bamana \"farin\" also occurs in other expressions."
+ },
+ "Chef de guerre": {
+  "Bamana Name": "Kɛlɛkuntigi",
+  "French synonyms": [
+   "Kèlè-Tigui",
+   "chefs de guerre"
+  ],
+  "Bamana synonyms": [],
+  "type": "role",
+  "roles": []
+ },
+ "Ibn Khaldoun": {
+  "Bamana Name": "Ibini Kalidumu",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "editorial",
+  "roles": [],
+  "notes": "Cited in a footnote by the editor."
+ },
+ "Askia Mohamed": {
+  "Bamana Name": "Asikiya Mohamɛdi",
+  "French synonyms": [],
+  "Bamana synonyms": [],
+  "type": "editorial",
+  "roles": [],
+  "notes": "Cited in a footnote by the editor."
+ },
+ "Delafosse": {
+  "Bamana Name": "Delafɔsi",
+  "French synonyms": [
+   "Maurice Delafosse"
+  ],
+  "Bamana synonyms": [],
+  "type": "editorial",
+  "roles": [],
+  "notes": "Cited in a footnote by the editor."
+ },
+ "Fodéba Keïta": {
+  "Bamana Name": "Fodeba Keyita",
+  "French synonyms": [
+   "Kéita Fodeba"
+  ],
+  "Bamana synonyms": [],
+  "type": "editorial",
+  "roles": [],
+  "notes": "Cited in a footnote by the editor (recording)."
+ },
+ "Djobba": {
+  "Bamana Name": "Joba",
+  "French synonyms": [
+   "Djoba"
+  ],
+  "Bamana synonyms": [],
+  "type": "character",
+  "roles": [
+   "Roi"
+  ],
+  "notes": "King of the plains whose country Soundjata enters (row 1628: 'masakɛ kologɛlɛn Joba'; FR 'le puissant Djobba'). Found via the annotated corpus."
+ }
+}
