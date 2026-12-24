@@ -33,7 +33,7 @@ sunjata/
     fig*.tif                  RGB, 600 dpi, about 7 in wide, no caption text
     png/                      the same figures as PNG, 600 dpi (as drawn by the scripts in code/)
     pdf/                      the same figures as PDF (vector)
-    figure_captions_and_alt_text.txt
+    figure_captions.txt
 comparison/
   texts/  code/  data/  results/
 ```
