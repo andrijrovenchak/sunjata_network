@@ -30,7 +30,7 @@ sunjata/
   code/                       the three scripts for the figures and the signed analysis, and the scripts that made the tables
   naturalearth/               the two Natural Earth files for Fig. 1 (public domain)
   figures/
-    figure1.tif ... figure5.tif   RGB, 600 dpi, about 7 in wide, no caption text
+    fig*.tif                  RGB, 600 dpi, about 7 in wide, no caption text
     png/                      the same figures as PNG, 600 dpi (as drawn by the scripts in code/)
     pdf/                      the same figures as PDF (vector)
     figure_captions_and_alt_text.txt
