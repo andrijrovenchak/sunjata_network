@@ -1,0 +1,145 @@
+text,unit,links,scenario,hero,N,E,mean_deg,k_max,giant_pct,C,C_rand,path,path_rand,S,r_k,gamma,Q,att_top5,att_rand5,diam,n_comm
+Beowulf,15-word windows,same unit,full,Beowulf,41,51,2.49,14,73.2,0.264,0.062,2.71,3.59,5.65,-0.12,2.39,0.54,43.9,67.6,6,10
+Beowulf,15-word windows,same unit,hero removed,Beowulf,36,37,2.06,7,69.4,0.187,0.036,3.36,4.03,6.17,0.085,2.74,0.659,,,8,10
+Beowulf,15-word windows,same unit,hero split 3,Beowulf,43,55,2.56,9,74.4,0.254,0.043,3.04,3.67,7.04,0.076,2.32,0.562,,,7,9
+Beowulf,15-word windows,same unit,hero split 5,Beowulf,45,55,2.44,9,75.6,0.269,0.043,3.4,3.83,7.1,0.046,2.44,0.631,,,8,8
+Beowulf,15-word windows,same or neighboring unit,full,Beowulf,55,112,4.07,24,92.7,0.523,0.14,2.69,2.97,4.12,-0.163,2.1,0.452,,,6,7
+Beowulf,15-word windows,same or neighboring unit,hero removed,Beowulf,52,88,3.38,16,88.5,0.431,0.089,3.01,3.27,5.27,-0.021,2.19,0.522,,,7,8
+Beowulf,15-word windows,same or neighboring unit,hero split 3,Beowulf,57,123,4.32,18,93.0,0.485,0.134,2.8,2.97,3.84,-0.004,2.04,0.453,,,6,8
+Beowulf,15-word windows,same or neighboring unit,hero split 5,Beowulf,59,128,4.34,19,93.2,0.488,0.13,2.88,2.95,3.85,0.009,2.03,0.454,,,7,7
+Beowulf,sentences,same unit,full,Beowulf,53,103,3.89,20,86.8,0.501,0.127,2.69,3.05,4.46,-0.098,2.1,0.497,71.7,80.6,6,8
+Beowulf,sentences,same unit,hero removed,Beowulf,51,83,3.25,14,82.4,0.432,0.086,2.91,3.36,5.82,-0.004,2.22,0.569,,,7,9
+Beowulf,sentences,same unit,hero split 3,Beowulf,55,111,4.04,17,87.3,0.485,0.11,2.78,3.02,4.77,0.02,2.05,0.505,,,7,8
+Beowulf,sentences,same unit,hero split 5,Beowulf,57,114,4.0,18,87.7,0.465,0.111,2.81,3.05,4.55,-0.023,2.06,0.499,,,7,9
+Beowulf,sentences,same or neighboring unit,full,Beowulf,60,177,5.9,30,91.7,0.678,0.186,2.42,2.64,3.98,-0.177,1.87,0.38,,,5,8
+Beowulf,sentences,same or neighboring unit,hero removed,Beowulf,59,147,4.98,26,91.5,0.603,0.151,2.57,2.8,4.37,-0.116,1.94,0.451,,,5,7
+Beowulf,sentences,same or neighboring unit,hero split 3,Beowulf,62,190,6.13,29,91.9,0.658,0.188,2.46,2.62,3.71,-0.093,1.84,0.405,,,5,7
+Beowulf,sentences,same or neighboring unit,hero split 5,Beowulf,64,198,6.19,30,92.2,0.651,0.18,2.45,2.59,3.81,-0.097,1.83,0.393,,,5,9
+Candide,15-word windows,same unit,full,Candide,25,67,5.36,20,100.0,0.614,0.269,1.94,2.29,2.69,-0.374,1.83,0.232,92.0,95.2,4,4
+Candide,15-word windows,same unit,hero removed,Candide,23,47,4.09,11,100.0,0.485,0.174,2.32,2.49,2.99,-0.199,1.93,0.32,,,4,5
+Candide,15-word windows,same unit,hero split 3,Candide,27,78,5.78,14,100.0,0.554,0.235,2.08,2.27,2.57,-0.178,1.77,0.259,,,4,3
+Candide,15-word windows,same unit,hero split 5,Candide,29,86,5.93,16,100.0,0.512,0.238,2.1,2.29,2.35,-0.144,1.75,0.277,,,4,4
+Candide,15-word windows,same or neighboring unit,full,Candide,26,103,7.92,24,100.0,0.741,0.353,1.69,1.98,2.46,-0.397,1.67,0.176,,,3,4
+Candide,15-word windows,same or neighboring unit,hero removed,Candide,24,79,6.58,16,100.0,0.623,0.297,1.89,2.08,2.3,-0.292,1.69,0.206,,,4,3
+Candide,15-word windows,same or neighboring unit,hero split 3,Candide,28,121,8.64,19,100.0,0.698,0.326,1.79,1.96,2.34,-0.254,1.63,0.185,,,4,3
+Candide,15-word windows,same or neighboring unit,hero split 5,Candide,30,132,8.8,21,100.0,0.666,0.326,1.83,1.95,2.18,-0.209,1.62,0.195,,,4,4
+Candide,sentences,same unit,full,Candide,25,78,6.24,19,100.0,0.688,0.278,1.87,2.17,2.87,-0.413,1.76,0.221,88.0,95.2,3,3
+Candide,sentences,same unit,hero removed,Candide,22,59,5.36,13,100.0,0.693,0.245,1.92,2.16,3.18,-0.37,1.86,0.251,,,3,4
+Candide,sentences,same unit,hero split 3,Candide,27,94,6.96,16,100.0,0.645,0.291,1.93,2.13,2.45,-0.279,1.69,0.226,,,4,4
+Candide,sentences,same unit,hero split 5,Candide,29,103,7.1,17,100.0,0.58,0.283,1.94,2.13,2.25,-0.231,1.68,0.221,,,4,4
+Candide,sentences,same or neighboring unit,full,Candide,27,112,8.3,25,100.0,0.693,0.331,1.74,2.02,2.44,-0.432,1.61,0.167,,,3,4
+Candide,sentences,same or neighboring unit,hero removed,Candide,24,87,7.25,17,100.0,0.642,0.317,1.81,2.05,2.29,-0.352,1.65,0.195,,,4,4
+Candide,sentences,same or neighboring unit,hero split 3,Candide,29,132,9.1,20,100.0,0.66,0.336,1.79,2.0,2.18,-0.327,1.58,0.184,,,4,3
+Candide,sentences,same or neighboring unit,hero split 5,Candide,31,144,9.29,22,100.0,0.628,0.307,1.85,1.99,2.2,-0.242,1.57,0.202,,,4,3
+Forsyte Part I,15-word windows,same unit,full,Soames,36,101,5.61,16,100.0,0.47,0.22,2.43,2.43,2.13,0.007,1.85,0.303,91.7,93.6,5,5
+Forsyte Part I,15-word windows,same unit,hero removed,Soames,34,85,5.0,14,100.0,0.434,0.199,2.49,2.52,2.2,0.036,1.95,0.335,,,5,5
+Forsyte Part I,15-word windows,same unit,hero split 3,Soames,38,112,5.89,17,100.0,0.473,0.238,2.42,2.41,1.98,0.006,1.82,0.285,,,5,5
+Forsyte Part I,15-word windows,same unit,hero split 5,Soames,40,119,5.95,17,100.0,0.46,0.207,2.43,2.43,2.22,0.004,1.81,0.312,,,5,5
+Forsyte Part I,15-word windows,same or neighboring unit,full,Soames,38,186,9.79,26,100.0,0.752,0.321,1.88,2.01,2.5,-0.172,1.6,0.236,,,3,4
+Forsyte Part I,15-word windows,same or neighboring unit,hero removed,Soames,37,162,8.76,25,100.0,0.716,0.298,1.94,2.08,2.57,-0.159,1.63,0.254,,,3,5
+Forsyte Part I,15-word windows,same or neighboring unit,hero split 3,Soames,40,208,10.4,28,100.0,0.739,0.333,1.87,2.01,2.38,-0.178,1.58,0.227,,,3,4
+Forsyte Part I,15-word windows,same or neighboring unit,hero split 5,Soames,42,225,10.71,30,100.0,0.732,0.332,1.87,2.01,2.37,-0.166,1.57,0.208,,,3,5
+Forsyte Part I,sentences,same unit,full,Nicholas,36,164,9.11,23,100.0,0.737,0.316,1.94,2.07,2.48,-0.015,1.61,0.244,88.9,94.1,4,4
+Forsyte Part I,sentences,same unit,hero removed,Nicholas,35,141,8.06,18,100.0,0.714,0.281,2.12,2.12,2.54,0.057,1.64,0.282,,,4,4
+Forsyte Part I,sentences,same unit,hero split 3,Nicholas,38,177,9.32,20,100.0,0.687,0.296,2.0,2.06,2.39,0.076,1.6,0.242,,,4,5
+Forsyte Part I,sentences,same unit,hero split 5,Nicholas,40,182,9.1,21,100.0,0.678,0.29,2.11,2.08,2.3,0.071,1.61,0.274,,,4,5
+Forsyte Part I,sentences,same or neighboring unit,full,Nicholas,38,231,12.16,26,100.0,0.805,0.378,1.77,1.89,2.27,-0.149,1.54,0.189,,,3,4
+Forsyte Part I,sentences,same or neighboring unit,hero removed,Nicholas,37,205,11.08,24,100.0,0.799,0.372,1.84,1.92,2.24,-0.134,1.57,0.208,,,4,4
+Forsyte Part I,sentences,same or neighboring unit,hero split 3,Nicholas,40,250,12.5,27,100.0,0.786,0.375,1.79,1.89,2.21,-0.133,1.53,0.203,,,3,3
+Forsyte Part I,sentences,same or neighboring unit,hero split 5,Nicholas,42,262,12.48,29,100.0,0.774,0.355,1.81,1.91,2.3,-0.165,1.53,0.197,,,3,4
+Gallic War I-IV,15-word windows,same unit,full,Caesar,25,30,2.4,12,72.0,0.325,0.062,2.34,3.23,7.28,-0.184,2.41,0.487,20.0,66.7,5,7
+Gallic War I-IV,15-word windows,same unit,hero removed,Caesar,23,18,1.57,3,21.7,0.174,0.008,1.7,2.84,35.33,-0.082,3.14,0.796,,,3,7
+Gallic War I-IV,15-word windows,same unit,hero split 3,Caesar,27,33,2.44,8,74.1,0.315,0.045,2.72,3.29,8.43,0.018,2.35,0.596,,,6,6
+Gallic War I-IV,15-word windows,same unit,hero split 5,Caesar,29,33,2.28,7,75.9,0.315,0.04,3.39,3.68,8.65,0.111,2.6,0.64,,,8,7
+Gallic War I-IV,15-word windows,same or neighboring unit,full,Caesar,33,52,3.15,22,93.9,0.46,0.114,2.38,2.98,5.08,-0.293,2.25,0.443,,,5,6
+Gallic War I-IV,15-word windows,same or neighboring unit,hero removed,Caesar,29,30,2.07,4,37.9,0.305,0.028,2.67,4.0,16.32,-0.112,2.7,0.741,,,6,6
+Gallic War I-IV,15-word windows,same or neighboring unit,hero split 3,Caesar,35,57,3.26,12,94.3,0.408,0.084,2.88,3.09,5.23,-0.18,2.14,0.537,,,6,5
+Gallic War I-IV,15-word windows,same or neighboring unit,hero split 5,Caesar,37,59,3.19,9,94.6,0.378,0.076,3.11,3.17,5.04,-0.042,2.16,0.543,,,7,6
+Gallic War I-IV,sentences,same unit,full,Caesar,36,64,3.56,22,100.0,0.514,0.144,2.49,2.99,4.28,-0.277,2.16,0.451,44.4,93.1,5,5
+Gallic War I-IV,sentences,same unit,hero removed,Caesar,33,42,2.55,7,72.7,0.331,0.058,2.95,3.5,6.8,-0.015,2.42,0.648,,,6,6
+Gallic War I-IV,sentences,same unit,hero split 3,Caesar,38,71,3.74,12,100.0,0.393,0.11,2.83,2.94,3.73,-0.132,2.05,0.464,,,6,5
+Gallic War I-IV,sentences,same unit,hero split 5,Caesar,40,74,3.7,10,100.0,0.359,0.088,2.91,3.04,4.28,-0.111,2.05,0.492,,,6,5
+Gallic War I-IV,sentences,same or neighboring unit,full,Caesar,40,93,4.65,30,100.0,0.701,0.193,2.18,2.64,4.41,-0.319,2.04,0.4,,,4,5
+Gallic War I-IV,sentences,same or neighboring unit,hero removed,Caesar,37,63,3.41,11,100.0,0.493,0.088,3.19,3.05,5.33,-0.254,2.1,0.553,,,7,6
+Gallic War I-IV,sentences,same or neighboring unit,hero split 3,Caesar,42,104,4.95,16,100.0,0.645,0.169,2.43,2.61,4.1,-0.257,1.96,0.422,,,4,6
+Gallic War I-IV,sentences,same or neighboring unit,hero split 5,Caesar,44,106,4.82,13,100.0,0.613,0.153,2.57,2.7,4.2,-0.205,1.96,0.466,,,4,5
+Gallic War I-VII,15-word windows,same unit,full,Caesar,71,87,2.45,25,69.0,0.31,0.046,2.97,4.0,9.18,-0.166,2.41,0.689,11.3,61.7,6,14
+Gallic War I-VII,15-word windows,same unit,hero removed,Caesar,64,62,1.94,5,25.0,0.267,0.006,2.9,5.41,79.21,0.203,2.73,0.864,,,6,15
+Gallic War I-VII,15-word windows,same unit,hero split 3,Caesar,73,91,2.49,12,69.9,0.296,0.029,3.53,4.17,12.18,0.023,2.32,0.732,,,7,14
+Gallic War I-VII,15-word windows,same unit,hero split 5,Caesar,75,92,2.45,9,70.7,0.29,0.026,3.8,4.38,12.71,0.12,2.33,0.744,,,7,14
+Gallic War I-VII,15-word windows,same or neighboring unit,full,Caesar,85,171,4.02,55,90.6,0.533,0.117,2.44,3.1,5.8,-0.242,2.06,0.494,,,5,11
+Gallic War I-VII,15-word windows,same or neighboring unit,hero removed,Caesar,76,116,3.05,13,61.8,0.388,0.046,3.1,3.74,10.27,0.185,2.16,0.672,,,6,14
+Gallic War I-VII,15-word windows,same or neighboring unit,hero split 3,Caesar,87,182,4.18,25,90.8,0.484,0.103,3.0,3.21,5.04,-0.195,1.99,0.555,,,6,10
+Gallic War I-VII,15-word windows,same or neighboring unit,hero split 5,Caesar,89,187,4.2,19,91.0,0.471,0.081,3.1,3.21,6.06,-0.092,1.98,0.573,,,6,10
+Gallic War I-VII,sentences,same unit,full,Caesar,87,212,4.87,55,95.4,0.572,0.123,2.5,2.94,5.47,-0.199,1.89,0.518,66.7,90.5,5,8
+Gallic War I-VII,sentences,same unit,hero removed,Caesar,82,157,3.83,13,82.9,0.464,0.056,3.63,3.33,7.55,0.163,1.97,0.677,,,8,12
+Gallic War I-VII,sentences,same unit,hero split 3,Caesar,89,229,5.15,28,95.5,0.527,0.112,2.88,2.95,4.83,-0.159,1.86,0.557,,,6,8
+Gallic War I-VII,sentences,same unit,hero split 5,Caesar,91,238,5.23,27,95.6,0.521,0.101,2.95,2.97,5.18,-0.076,1.84,0.565,,,6,8
+Gallic War I-VII,sentences,same or neighboring unit,full,Caesar,95,328,6.91,74,97.9,0.69,0.191,2.23,2.63,4.26,-0.233,1.78,0.44,,,4,6
+Gallic War I-VII,sentences,same or neighboring unit,hero removed,Caesar,90,254,5.64,26,92.2,0.548,0.12,3.07,2.86,4.27,0.066,1.79,0.51,,,7,9
+Gallic War I-VII,sentences,same or neighboring unit,hero split 3,Caesar,97,351,7.24,37,97.9,0.649,0.172,2.54,2.64,3.91,-0.195,1.74,0.457,,,4,5
+Gallic War I-VII,sentences,same or neighboring unit,hero split 5,Caesar,99,369,7.45,31,98.0,0.642,0.159,2.6,2.64,4.1,-0.092,1.72,0.455,,,4,6
+Laxdaela Saga,15-word windows,same unit,full,Olaf Peacock,76,295,7.76,32,100.0,0.478,0.179,2.39,2.44,2.73,-0.131,1.7,0.342,93.4,94.5,5,6
+Laxdaela Saga,15-word windows,same unit,hero removed,Olaf Peacock,75,263,7.01,27,100.0,0.441,0.16,2.56,2.53,2.72,-0.106,1.74,0.369,,,6,5
+Laxdaela Saga,15-word windows,same unit,hero split 3,Olaf Peacock,78,307,7.87,30,100.0,0.466,0.17,2.42,2.46,2.79,-0.103,1.69,0.344,,,5,5
+Laxdaela Saga,15-word windows,same unit,hero split 5,Olaf Peacock,80,310,7.75,30,100.0,0.463,0.166,2.45,2.47,2.81,-0.1,1.7,0.355,,,5,5
+Laxdaela Saga,15-word windows,same or neighboring unit,full,Olaf Peacock,79,483,12.23,42,100.0,0.551,0.227,2.09,2.13,2.48,-0.124,1.53,0.287,,,4,5
+Laxdaela Saga,15-word windows,same or neighboring unit,hero removed,Olaf Peacock,78,441,11.31,36,100.0,0.539,0.21,2.16,2.18,2.58,-0.108,1.55,0.303,,,5,4
+Laxdaela Saga,15-word windows,same or neighboring unit,hero split 3,Olaf Peacock,81,505,12.47,39,100.0,0.54,0.219,2.11,2.13,2.49,-0.091,1.52,0.298,,,4,4
+Laxdaela Saga,15-word windows,same or neighboring unit,hero split 5,Olaf Peacock,83,509,12.27,40,100.0,0.539,0.221,2.13,2.14,2.45,-0.098,1.52,0.302,,,5,4
+Laxdaela Saga,sentences,same unit,full,Olaf Peacock,78,385,9.87,38,100.0,0.58,0.215,2.22,2.3,2.81,-0.173,1.6,0.33,93.6,94.7,4,4
+Laxdaela Saga,sentences,same unit,hero removed,Olaf Peacock,77,347,9.01,36,100.0,0.54,0.188,2.35,2.36,2.89,-0.16,1.61,0.353,,,5,5
+Laxdaela Saga,sentences,same unit,hero split 3,Olaf Peacock,80,400,10.0,39,100.0,0.561,0.21,2.26,2.29,2.7,-0.147,1.59,0.338,,,5,4
+Laxdaela Saga,sentences,same unit,hero split 5,Olaf Peacock,82,405,9.88,40,100.0,0.557,0.196,2.29,2.31,2.87,-0.151,1.59,0.355,,,5,4
+Laxdaela Saga,sentences,same or neighboring unit,full,Olaf Peacock,79,562,14.23,49,100.0,0.595,0.26,1.98,2.04,2.36,-0.18,1.49,0.278,,,4,5
+Laxdaela Saga,sentences,same or neighboring unit,hero removed,Olaf Peacock,78,513,13.15,44,100.0,0.575,0.238,2.05,2.08,2.46,-0.16,1.5,0.295,,,5,5
+Laxdaela Saga,sentences,same or neighboring unit,hero split 3,Olaf Peacock,81,582,14.37,47,100.0,0.582,0.247,2.01,2.05,2.4,-0.153,1.48,0.299,,,4,4
+Laxdaela Saga,sentences,same or neighboring unit,hero split 5,Olaf Peacock,83,594,14.31,48,100.0,0.582,0.248,2.02,2.05,2.38,-0.149,1.48,0.306,,,4,4
+Pride and Prejudice (ch. 1-22),15-word windows,same unit,full,Elizabeth,28,85,6.07,16,100.0,0.395,0.25,2.17,2.28,1.66,-0.18,1.73,0.199,92.9,95.4,5,4
+Pride and Prejudice (ch. 1-22),15-word windows,same unit,hero removed,Elizabeth,27,69,5.11,12,100.0,0.319,0.193,2.25,2.39,1.76,-0.206,1.82,0.241,,,5,4
+Pride and Prejudice (ch. 1-22),15-word windows,same unit,hero split 3,Elizabeth,30,97,6.47,15,100.0,0.377,0.24,2.16,2.25,1.64,-0.148,1.7,0.218,,,5,5
+Pride and Prejudice (ch. 1-22),15-word windows,same unit,hero split 5,Elizabeth,32,104,6.5,17,100.0,0.407,0.244,2.16,2.3,1.77,-0.224,1.7,0.244,,,5,5
+Pride and Prejudice (ch. 1-22),15-word windows,same or neighboring unit,full,Elizabeth,29,152,10.48,22,100.0,0.755,0.384,1.67,1.84,2.17,-0.256,1.58,0.17,,,3,3
+Pride and Prejudice (ch. 1-22),15-word windows,same or neighboring unit,hero removed,Elizabeth,28,130,9.29,21,100.0,0.752,0.363,1.72,1.9,2.28,-0.245,1.62,0.196,,,3,3
+Pride and Prejudice (ch. 1-22),15-word windows,same or neighboring unit,hero split 3,Elizabeth,31,177,11.42,24,100.0,0.741,0.376,1.67,1.84,2.17,-0.202,1.55,0.164,,,3,4
+Pride and Prejudice (ch. 1-22),15-word windows,same or neighboring unit,hero split 5,Elizabeth,33,193,11.7,26,100.0,0.721,0.383,1.69,1.84,2.06,-0.215,1.54,0.169,,,3,4
+Pride and Prejudice (ch. 1-22),sentences,same unit,full,Elizabeth,28,138,9.86,21,100.0,0.728,0.369,1.69,1.85,2.16,-0.201,1.59,0.18,96.4,96.4,3,4
+Pride and Prejudice (ch. 1-22),sentences,same unit,hero removed,Elizabeth,27,117,8.67,19,100.0,0.71,0.34,1.75,1.9,2.27,-0.18,1.64,0.212,,,3,3
+Pride and Prejudice (ch. 1-22),sentences,same unit,hero split 3,Elizabeth,30,158,10.53,22,100.0,0.701,0.372,1.69,1.84,2.05,-0.147,1.57,0.188,,,3,3
+Pride and Prejudice (ch. 1-22),sentences,same unit,hero split 5,Elizabeth,32,172,10.75,24,100.0,0.689,0.355,1.71,1.85,2.1,-0.156,1.56,0.18,,,3,4
+Pride and Prejudice (ch. 1-22),sentences,same or neighboring unit,full,Elizabeth,29,180,12.41,27,100.0,0.804,0.409,1.57,1.76,2.21,-0.324,1.52,0.128,,,3,4
+Pride and Prejudice (ch. 1-22),sentences,same or neighboring unit,hero removed,Elizabeth,28,153,10.93,25,100.0,0.788,0.41,1.62,1.82,2.16,-0.269,1.56,0.14,,,3,5
+Pride and Prejudice (ch. 1-22),sentences,same or neighboring unit,hero split 3,Elizabeth,31,210,13.55,28,100.0,0.784,0.439,1.57,1.74,1.97,-0.25,1.49,0.13,,,3,4
+Pride and Prejudice (ch. 1-22),sentences,same or neighboring unit,hero split 5,Elizabeth,33,232,14.06,30,100.0,0.768,0.422,1.58,1.75,2.01,-0.208,1.48,0.135,,,3,4
+Pride and Prejudice (full),15-word windows,same unit,full,Elizabeth,35,150,8.57,25,100.0,0.576,0.298,1.92,2.09,2.11,-0.256,1.64,0.197,88.6,94.3,4,4
+Pride and Prejudice (full),15-word windows,same unit,hero removed,Elizabeth,33,125,7.58,21,100.0,0.528,0.305,1.97,2.11,1.86,-0.224,1.71,0.228,,,4,3
+Pride and Prejudice (full),15-word windows,same unit,hero split 3,Elizabeth,37,173,9.35,24,100.0,0.559,0.313,1.91,2.06,1.93,-0.191,1.61,0.183,,,4,4
+Pride and Prejudice (full),15-word windows,same unit,hero split 5,Elizabeth,39,188,9.64,26,100.0,0.563,0.294,1.93,2.06,2.04,-0.179,1.6,0.203,,,4,3
+Pride and Prejudice (full),15-word windows,same or neighboring unit,full,Elizabeth,35,248,14.17,32,100.0,0.752,0.408,1.59,1.74,2.01,-0.28,1.48,0.133,,,3,3
+Pride and Prejudice (full),15-word windows,same or neighboring unit,hero removed,Elizabeth,34,216,12.71,27,100.0,0.725,0.389,1.65,1.79,2.02,-0.23,1.51,0.158,,,3,4
+Pride and Prejudice (full),15-word windows,same or neighboring unit,hero split 3,Elizabeth,37,286,15.46,30,100.0,0.744,0.418,1.59,1.73,1.94,-0.216,1.46,0.133,,,3,4
+Pride and Prejudice (full),15-word windows,same or neighboring unit,hero split 5,Elizabeth,39,312,16.0,32,100.0,0.728,0.418,1.6,1.72,1.87,-0.18,1.45,0.131,,,3,4
+Pride and Prejudice (full),sentences,same unit,full,Elizabeth,35,216,12.34,28,100.0,0.734,0.379,1.68,1.83,2.11,-0.258,1.53,0.154,94.3,94.3,3,4
+Pride and Prejudice (full),sentences,same unit,hero removed,Elizabeth,34,188,11.06,26,100.0,0.716,0.375,1.74,1.89,2.07,-0.231,1.56,0.179,,,3,3
+Pride and Prejudice (full),sentences,same unit,hero split 3,Elizabeth,37,250,13.51,29,100.0,0.724,0.389,1.67,1.81,2.02,-0.208,1.5,0.137,,,3,4
+Pride and Prejudice (full),sentences,same unit,hero split 5,Elizabeth,39,277,14.21,31,100.0,0.7,0.396,1.67,1.8,1.91,-0.199,1.49,0.137,,,3,4
+Pride and Prejudice (full),sentences,same or neighboring unit,full,Elizabeth,35,283,16.17,34,100.0,0.775,0.421,1.52,1.68,2.02,-0.309,1.44,0.119,,,2,3
+Pride and Prejudice (full),sentences,same or neighboring unit,hero removed,Elizabeth,34,249,14.65,32,100.0,0.757,0.412,1.56,1.71,2.01,-0.271,1.47,0.133,,,3,4
+Pride and Prejudice (full),sentences,same or neighboring unit,hero split 3,Elizabeth,37,327,17.68,35,100.0,0.763,0.429,1.51,1.66,1.96,-0.27,1.43,0.112,,,3,4
+Pride and Prejudice (full),sentences,same or neighboring unit,hero split 5,Elizabeth,39,362,18.56,37,100.0,0.746,0.436,1.51,1.66,1.87,-0.23,1.42,0.109,,,3,4
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same unit,full,Francis,22,49,4.45,16,100.0,0.481,0.219,2.01,2.39,2.61,-0.47,1.83,0.315,72.7,94.7,3,2
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same unit,hero removed,Francis,16,33,4.12,8,100.0,0.504,0.195,2.22,2.26,2.63,0.143,1.91,0.277,,,4,4
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same unit,hero split 3,Francis,24,58,4.83,10,100.0,0.352,0.189,2.21,2.32,1.96,-0.282,1.83,0.351,,,4,3
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same unit,hero split 5,Francis,26,59,4.54,9,100.0,0.333,0.16,2.41,2.45,2.12,0.01,1.9,0.37,,,5,4
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same or neighboring unit,full,Francis,27,72,5.33,24,100.0,0.616,0.257,1.9,2.38,3.0,-0.405,1.81,0.255,,,4,4
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same or neighboring unit,hero removed,Francis,22,48,4.36,10,86.4,0.45,0.181,2.15,2.43,2.82,0.192,1.81,0.294,,,4,5
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same or neighboring unit,hero split 3,Francis,29,90,6.21,21,100.0,0.49,0.264,2.01,2.25,2.07,-0.335,1.75,0.271,,,4,3
+"St Francis (Sabatier, ch. I-XX)",15-word windows,same or neighboring unit,hero split 5,Francis,31,98,6.32,16,100.0,0.466,0.235,2.18,2.27,2.07,-0.043,1.74,0.27,,,4,3
+"St Francis (Sabatier, ch. I-XX)",sentences,same unit,full,Francis,25,68,5.44,22,100.0,0.578,0.22,1.86,2.3,3.25,-0.373,1.77,0.294,68.0,92.9,3,4
+"St Francis (Sabatier, ch. I-XX)",sentences,same unit,hero removed,Francis,20,46,4.6,9,85.0,0.512,0.21,2.0,2.31,2.82,0.359,1.89,0.317,,,4,5
+"St Francis (Sabatier, ch. I-XX)",sentences,same unit,hero split 3,Francis,27,83,6.15,18,100.0,0.485,0.239,2.07,2.2,2.17,-0.252,1.75,0.289,,,4,3
+"St Francis (Sabatier, ch. I-XX)",sentences,same unit,hero split 5,Francis,29,88,6.07,14,100.0,0.48,0.216,2.24,2.25,2.24,-0.055,1.75,0.301,,,5,3
+"St Francis (Sabatier, ch. I-XX)",sentences,same or neighboring unit,full,Francis,27,84,6.22,26,100.0,0.717,0.281,1.76,2.21,3.2,-0.364,1.81,0.243,,,2,4
+"St Francis (Sabatier, ch. I-XX)",sentences,same or neighboring unit,hero removed,Francis,24,58,4.83,10,87.5,0.408,0.184,2.17,2.35,2.4,0.211,1.74,0.289,,,5,5
+"St Francis (Sabatier, ch. I-XX)",sentences,same or neighboring unit,hero split 3,Francis,29,109,7.52,24,100.0,0.541,0.293,1.8,2.1,2.16,-0.385,1.68,0.212,,,3,5
+"St Francis (Sabatier, ch. I-XX)",sentences,same or neighboring unit,hero split 5,Francis,31,119,7.68,18,100.0,0.525,0.294,1.91,2.08,1.94,-0.243,1.69,0.22,,,4,5
