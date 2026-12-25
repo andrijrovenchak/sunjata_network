@@ -1,0 +1,10 @@
+# draft figures for the manuscript only
+sunjata/figs300dpi/
+
+# Python
+__pycache__/
+*.pyc
+
+# system files
+.DS_Store
+Thumbs.db
