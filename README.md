@@ -61,8 +61,7 @@ python run_comparison.py && python check_against_saved.py       # about 35 s
 | Fig. 4 phases | `code/sunjata_figures.py` | `fig4_phases` | |
 | Fig. 5 comparison | `code/sunjata_figures.py` | `fig5_comparison` | |
 
-The scripts write PNG at 600 dpi (or PDF with `--format pdf`). The TIFF files `figure1.tif` to `figure5.tif` were made
-from these PNG files (RGB, LZW compression, no caption text).
+The scripts write PNG at 600 dpi (or PDF with `--format pdf`). The TIFF files `fig*.tif` were made from these PNG files.
 
 **How Fig. 1 was made.** Coastline and rivers (Niger, Senegal, Bafing, Bakoy, Gambia, Baoulé, Bani) come from Natural Earth
 (public domain, 1:50m land and 1:10m rivers): `ne_50m_land.geojson` and `ne_10m_rivers_lake_centerlines.geojson`
