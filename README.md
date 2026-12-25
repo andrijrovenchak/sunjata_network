@@ -1,7 +1,8 @@
 # Character Networks of an African Epic: Niane's *Sunjata* in French and Bamana
 
 Supporting files for the paper by Andrij Rovenchak.
-Citation and DOI: [to be added]. Contact: [to be added].
+Citation and DOI: [to be added].
+For questions about the data or code, please open an issue in this repository.
 
 The repository has two parts:
 
