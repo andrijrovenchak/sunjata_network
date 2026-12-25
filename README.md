@@ -8,7 +8,7 @@ The repository has two parts:
 | Folder | Content |
 |---|---|
 | `sunjata/` | The analysis of Niane's *Soundjata ou l'épopée mandingue* (1960) in French and in the Bamana translation by Tarawore (2021): dictionary, mention table, networks, signed network, figures. |
-| `comparison/` | Code and results for the nine comparison texts (Section 2.4, Section 4.6, Table 4, Fig. 5 of the paper), all in the public domain. |
+| `comparison/` | Code and results for the seven comparison texts, nine versions in all (Section 2.4, Section 4.6, Table 4, Fig. 5 of the paper), all in the public domain. |
 
 ## What is not included
 
@@ -112,7 +112,7 @@ sunjata_signed_edges.csv, sunjata_signed_network.graphml, sunjata_signed_balance
                                       signed network (65 characters, 123 links: 107 friendly, 16 hostile) and balance tests
 sunjata_language_*.csv                French-only versus Bamana-only networks
 comparison_*_v2.csv, comparison_character_lists_v2.json
-                                      Sunjata and the nine comparison texts (Table 4, Fig. 5)
+                                      Sunjata and the seven comparison texts (nine versions; Table 4, Fig. 5)
 ```
 
 ### Code (`sunjata/code/`)
@@ -176,8 +176,8 @@ code/       name_lists.py       alias lists of all comparison texts (first batch
 data/       name_lists_as_json.json   the same alias lists as JSON (for reading; the code uses name_lists.py)
 results/    comparison_network_metrics.csv, comparison_assortativity_bootstrap.csv     output of run_comparison.py
             *_no_gods.csv       sensitivity run without the nodes God (Beowulf) and Dieu (Candide), see below
-            saved_in_paper/     the tables behind Table 4 and Fig. 5 (the Sunjata rows removed); the same
-                                tables with the Sunjata rows are in ../sunjata/data/comparison_*_v2.csv
+            (the tables behind Table 4 and Fig. 5, with the Sunjata rows, are ../sunjata/data/comparison_*_v2.csv;
+                                check_against_saved.py compares the run with them)
 ```
 
 ### Running it
